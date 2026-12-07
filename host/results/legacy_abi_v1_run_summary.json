@@ -1,0 +1,57 @@
+{
+  "run_type": "initial functional baseline",
+  "trace_frames": 6000,
+  "injector_attempted": 6000,
+  "injector_enqueued": 6000,
+  "injector_dropped": 0,
+  "monitor_examined": 6000,
+  "injector_timely_fraction": 1.0,
+  "observed_examined_fraction": 1.0,
+  "attack_true_positives": 150,
+  "attack_missed": 0,
+  "benign_false_positives": 0,
+  "injector_lateness_ns": {
+    "median": 405811.0,
+    "p95": 550525,
+    "p99": 810815
+  },
+  "service_latency_ns": {
+    "median": 765420.0,
+    "p95": 1065069,
+    "p99": 1265727
+  },
+  "accounting_pass": true,
+  "episodes": [
+    {
+      "episode_id": 1,
+      "evidence_frames": 50,
+      "examined_frames": 50,
+      "fraction_examined": 1.0,
+      "any_examined": true,
+      "all_examined": true,
+      "detected": true,
+      "alerted_frames": 50
+    },
+    {
+      "episode_id": 2,
+      "evidence_frames": 50,
+      "examined_frames": 50,
+      "fraction_examined": 1.0,
+      "any_examined": true,
+      "all_examined": true,
+      "detected": true,
+      "alerted_frames": 50
+    },
+    {
+      "episode_id": 3,
+      "evidence_frames": 50,
+      "examined_frames": 50,
+      "fraction_examined": 1.0,
+      "any_examined": true,
+      "all_examined": true,
+      "detected": true,
+      "alerted_frames": 50
+    }
+  ],
+  "deadline_coverage": "Not calculated: service deadline D not yet specified"
+}

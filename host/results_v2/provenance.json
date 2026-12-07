@@ -1,0 +1,117 @@
+{
+  "abi_version": 2,
+  "implementation": "ABI v2 (POSIX named semaphore /sentinel_rx_ready + CLOCK_MONOTONIC watchdog + /proc recover)",
+  "source_sha256": {
+    "qnx/common/sentinel_protocol.h": "6504627120c8462dc4cff390b0b3c5686ec270bc3c3740ba7b953bb3d19a5eef",
+    "qnx/common/sentinel_trace.h": "e99b78e8eed59e336505dbb7d7b43c6c9b8eb7367fffbb046b13dbb084dbd225",
+    "qnx/common/sentinel_node.c": "35aee46b379b77c14a1f5566324bb99f503f1e8afb1a1ce108f953873df99d55",
+    "tests/protocol_layout.c": "559d65eabde861c70c7a1c595ce9eaac0d341435134062de2f3fcd254a818ab0"
+  },
+  "binary_sha256": {
+    "build/sentinel_node": "c07e54c9f830f138acc0d66e03a98ae1f66833ff9f6059caded2b9b873e3f10f",
+    "build/protocol_layout": "0a33c295cd9ddb64bf7767db667110ac072b3570c4141622e3dc962ca839eb09"
+  },
+  "trace_sha256": {
+    "host/traces/trace.bin": "44dd88ee8eb95ffafac651d7a5d02ec1f5680ab5b340630a95897ad9216d20a3",
+    "host/traces/manifest.json": "28c5cd25448978eab23c8f81319c23aea010f8613044b5edc01b79f562101a31",
+    "host/traces/truth.csv": "48f7af66315c6c042b70830b39feb90e57a1d7c4b2f860c4668935a56d1b3ccd",
+    "host/traces/episodes.csv": "ffcff5dbdb8c7d33970faa60687cb086f920d1dd3dc1d3bec90a155ff2b651b9"
+  },
+  "qnx_guest": {
+    "uname": "QNX noname 8.0.0 2026/10/30-09:10:05EDT x86pc x86_64",
+    "pidin_info": "CPU:X86_64 Release:8.0.0 FreeMem:850MB/1023MB Processes:21 Threads:116 2x AMD x86_64 3109MHz",
+    "ip": "192.168.122.200"
+  },
+  "qemu_configuration": "qemu-system-x86_64 -smp 2 --enable-kvm --cpu host -m 1G -drive file=output/disk-qemu.vmdk,if=ide,id=drv0 -netdev bridge,br=virbr0,id=net0 -device virtio-net-pci,netdev=net0,mac=52:54:00:d3:e8:cb -pidfile output/qemu.pid -nographic -kernel output/ifs.bin -serial file:output/qemu.out -object rng-random,filename=/dev/urandom,id=rng0 -device virtio-rng-pci,rng=rng0 -nographic",
+  "run_parameters": {
+    "trace_frames": 6000,
+    "period_us": 1000,
+    "ring_capacity": 4096,
+    "start_delay_ns": 500000000,
+    "stall_start_ns": 500000000,
+    "stall_duration_ns": 4500000000,
+    "watchdog_grace_ns": 5000000000
+  },
+  "runs": [
+    {
+      "run_id": "base_10",
+      "condition": "baseline",
+      "injector_cmd": "/data/sentinel_node injector /data/trace.bin /data/inj_base_10.csv",
+      "monitor_cmd": "/data/sentinel_node monitor /data/mon_base_10.csv",
+      "inj_rc": "0",
+      "mon_rc": "0"
+    },
+    {
+      "run_id": "base_11",
+      "condition": "baseline",
+      "injector_cmd": "/data/sentinel_node injector /data/trace.bin /data/inj_base_11.csv",
+      "monitor_cmd": "/data/sentinel_node monitor /data/mon_base_11.csv",
+      "inj_rc": "0",
+      "mon_rc": "0"
+    },
+    {
+      "run_id": "base_12",
+      "condition": "baseline",
+      "injector_cmd": "/data/sentinel_node injector /data/trace.bin /data/inj_base_12.csv",
+      "monitor_cmd": "/data/sentinel_node monitor /data/mon_base_12.csv",
+      "inj_rc": "0",
+      "mon_rc": "0"
+    },
+    {
+      "run_id": "base_13",
+      "condition": "baseline",
+      "injector_cmd": "/data/sentinel_node injector /data/trace.bin /data/inj_base_13.csv",
+      "monitor_cmd": "/data/sentinel_node monitor /data/mon_base_13.csv",
+      "inj_rc": "0",
+      "mon_rc": "0"
+    },
+    {
+      "run_id": "base_14",
+      "condition": "baseline",
+      "injector_cmd": "/data/sentinel_node injector /data/trace.bin /data/inj_base_14.csv",
+      "monitor_cmd": "/data/sentinel_node monitor /data/mon_base_14.csv",
+      "inj_rc": "0",
+      "mon_rc": "0"
+    },
+    {
+      "run_id": "stall_10",
+      "condition": "stall",
+      "injector_cmd": "/data/sentinel_node injector /data/trace.bin /data/inj_stall_10.csv",
+      "monitor_cmd": "/data/sentinel_node monitor /data/mon_stall_10.csv 500000000 4500000000",
+      "inj_rc": "0",
+      "mon_rc": "0"
+    },
+    {
+      "run_id": "stall_11",
+      "condition": "stall",
+      "injector_cmd": "/data/sentinel_node injector /data/trace.bin /data/inj_stall_11.csv",
+      "monitor_cmd": "/data/sentinel_node monitor /data/mon_stall_11.csv 500000000 4500000000",
+      "inj_rc": "0",
+      "mon_rc": "0"
+    },
+    {
+      "run_id": "stall_12",
+      "condition": "stall",
+      "injector_cmd": "/data/sentinel_node injector /data/trace.bin /data/inj_stall_12.csv",
+      "monitor_cmd": "/data/sentinel_node monitor /data/mon_stall_12.csv 500000000 4500000000",
+      "inj_rc": "0",
+      "mon_rc": "0"
+    },
+    {
+      "run_id": "stall_13",
+      "condition": "stall",
+      "injector_cmd": "/data/sentinel_node injector /data/trace.bin /data/inj_stall_13.csv",
+      "monitor_cmd": "/data/sentinel_node monitor /data/mon_stall_13.csv 500000000 4500000000",
+      "inj_rc": "0",
+      "mon_rc": "0"
+    },
+    {
+      "run_id": "stall_14",
+      "condition": "stall",
+      "injector_cmd": "/data/sentinel_node injector /data/trace.bin /data/inj_stall_14.csv",
+      "monitor_cmd": "/data/sentinel_node monitor /data/mon_stall_14.csv 500000000 4500000000",
+      "inj_rc": "0",
+      "mon_rc": "0"
+    }
+  ]
+}

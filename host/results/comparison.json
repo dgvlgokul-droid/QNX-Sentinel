@@ -1,0 +1,116 @@
+{
+  "trace_frames": 6000,
+  "baseline": {
+    "condition": "baseline",
+    "attempted": 6000,
+    "enqueued": 6000,
+    "dropped": 0,
+    "examined": 6000,
+    "drop_fraction": 0.0,
+    "attack_frames": 150,
+    "attack_true_positives": 150,
+    "attack_missed": 0,
+    "false_positives": 0,
+    "deadline_coverage": {
+      "1ms": {
+        "service": 0.8488333333333333,
+        "end_to_end": 0.483
+      },
+      "2ms": {
+        "service": 0.9993333333333333,
+        "end_to_end": 0.9965
+      },
+      "5ms": {
+        "service": 1.0,
+        "end_to_end": 1.0
+      },
+      "10ms": {
+        "service": 1.0,
+        "end_to_end": 1.0
+      }
+    },
+    "episodes": [
+      {
+        "episode_id": 1,
+        "examined": 50,
+        "total": 50,
+        "fraction_coverage": 1.0,
+        "all_coverage": true,
+        "detected": true
+      },
+      {
+        "episode_id": 2,
+        "examined": 50,
+        "total": 50,
+        "fraction_coverage": 1.0,
+        "all_coverage": true,
+        "detected": true
+      },
+      {
+        "episode_id": 3,
+        "examined": 50,
+        "total": 50,
+        "fraction_coverage": 1.0,
+        "all_coverage": true,
+        "detected": true
+      }
+    ]
+  },
+  "stall": {
+    "condition": "stall",
+    "attempted": 6000,
+    "enqueued": 5587,
+    "dropped": 413,
+    "examined": 5587,
+    "drop_fraction": 0.06883333333333333,
+    "attack_frames": 150,
+    "attack_true_positives": 100,
+    "attack_missed": 50,
+    "false_positives": 0,
+    "deadline_coverage": {
+      "1ms": {
+        "service": 0.204,
+        "end_to_end": 0.133
+      },
+      "2ms": {
+        "service": 0.23766666666666666,
+        "end_to_end": 0.2365
+      },
+      "5ms": {
+        "service": 0.23866666666666667,
+        "end_to_end": 0.2385
+      },
+      "10ms": {
+        "service": 0.2395,
+        "end_to_end": 0.23933333333333334
+      }
+    },
+    "episodes": [
+      {
+        "episode_id": 1,
+        "examined": 50,
+        "total": 50,
+        "fraction_coverage": 1.0,
+        "all_coverage": true,
+        "detected": true
+      },
+      {
+        "episode_id": 2,
+        "examined": 50,
+        "total": 50,
+        "fraction_coverage": 1.0,
+        "all_coverage": true,
+        "detected": true
+      },
+      {
+        "episode_id": 3,
+        "examined": 0,
+        "total": 50,
+        "fraction_coverage": 0.0,
+        "all_coverage": false,
+        "detected": false
+      }
+    ]
+  },
+  "accounting_valid": true
+}

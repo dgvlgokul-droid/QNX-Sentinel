@@ -1,0 +1,15 @@
+{
+  "format": "QNX Sentinel synthetic trace",
+  "format_version": 1,
+  "seed": 42,
+  "frame_count": 6000,
+  "period_ns": 1000000,
+  "duration_ns": 6000000000,
+  "bitrate": 500000,
+  "trace_header_bytes": 48,
+  "trace_record_bytes": 24,
+  "attack_identifier": "0x7F0",
+  "attack_model": "transmitted synthetic frames with unexpected CAN ID",
+  "arbitration_losses_modelled": false,
+  "detection_labels_stored_in_trace": false
+}

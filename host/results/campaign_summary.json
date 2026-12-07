@@ -1,0 +1,2963 @@
+{
+  "trace_frames": 6000,
+  "conditions": {
+    "baseline": {
+      "condition": "baseline",
+      "repetitions": 5,
+      "all_accounting_pass": true,
+      "attempted": {
+        "n": 5,
+        "min": 6000,
+        "median": 6000,
+        "mean": 6000,
+        "stdev": 0.0,
+        "max": 6000
+      },
+      "unattempted": {
+        "n": 5,
+        "min": 0,
+        "median": 0,
+        "mean": 0,
+        "stdev": 0.0,
+        "max": 0
+      },
+      "enqueued": {
+        "n": 5,
+        "min": 6000,
+        "median": 6000,
+        "mean": 6000,
+        "stdev": 0.0,
+        "max": 6000
+      },
+      "dropped": {
+        "n": 5,
+        "min": 0,
+        "median": 0,
+        "mean": 0,
+        "stdev": 0.0,
+        "max": 0
+      },
+      "examined": {
+        "n": 5,
+        "min": 6000,
+        "median": 6000,
+        "mean": 6000,
+        "stdev": 0.0,
+        "max": 6000
+      },
+      "drop_fraction": {
+        "n": 5,
+        "min": 0.0,
+        "median": 0.0,
+        "mean": 0.0,
+        "stdev": 0.0,
+        "max": 0.0
+      },
+      "uncovered_fraction": {
+        "n": 5,
+        "min": 0.0,
+        "median": 0.0,
+        "mean": 0.0,
+        "stdev": 0.0,
+        "max": 0.0
+      },
+      "attack_true_positives": {
+        "n": 5,
+        "min": 150,
+        "median": 150,
+        "mean": 150,
+        "stdev": 0.0,
+        "max": 150
+      },
+      "attack_missed": {
+        "n": 5,
+        "min": 0,
+        "median": 0,
+        "mean": 0,
+        "stdev": 0.0,
+        "max": 0
+      },
+      "benign_false_positives": {
+        "n": 5,
+        "min": 0,
+        "median": 0,
+        "mean": 0,
+        "stdev": 0.0,
+        "max": 0
+      },
+      "injector_lateness_median_ns": {
+        "n": 5,
+        "min": 405811.0,
+        "median": 555361.0,
+        "mean": 549971.5,
+        "stdev": 113461.1496344674,
+        "max": 708726.5
+      },
+      "injector_lateness_p99_ns": {
+        "n": 5,
+        "min": 748030,
+        "median": 810815,
+        "mean": 834347,
+        "stdev": 84277.73966475371,
+        "max": 974796
+      },
+      "service_latency_median_ns": {
+        "n": 5,
+        "min": 151070.5,
+        "median": 508672.5,
+        "mean": 498571.8,
+        "stdev": 288440.83478366927,
+        "max": 796751.5
+      },
+      "service_latency_p99_ns": {
+        "n": 5,
+        "min": 1169638,
+        "median": 1178740,
+        "mean": 1193444.4,
+        "stdev": 40583.414731882775,
+        "max": 1265727
+      },
+      "end_to_end_latency_median_ns": {
+        "n": 5,
+        "min": 759647.5,
+        "median": 1020830.5,
+        "mean": 1095822.4,
+        "stdev": 319775.9155718266,
+        "max": 1497465.5
+      },
+      "end_to_end_latency_p99_ns": {
+        "n": 5,
+        "min": 1685501,
+        "median": 1750358,
+        "mean": 1764202.6,
+        "stdev": 87189.19762390293,
+        "max": 1896871
+      },
+      "deadline_coverage": {
+        "1ms": {
+          "injector_timely": {
+            "n": 5,
+            "min": 0.9916666666666667,
+            "median": 0.998,
+            "mean": 0.9968333333333333,
+            "stdev": 0.0029627314724385108,
+            "max": 0.999
+          },
+          "service": {
+            "n": 5,
+            "min": 0.803,
+            "median": 0.8163333333333334,
+            "mean": 0.8225666666666667,
+            "stdev": 0.017424679177661887,
+            "max": 0.8488333333333333
+          },
+          "end_to_end": {
+            "n": 5,
+            "min": 0.48033333333333333,
+            "median": 0.49933333333333335,
+            "mean": 0.5009666666666667,
+            "stdev": 0.022503826835056796,
+            "max": 0.5363333333333333
+          }
+        },
+        "2ms": {
+          "injector_timely": {
+            "n": 5,
+            "min": 1.0,
+            "median": 1.0,
+            "mean": 1.0,
+            "stdev": 0.0,
+            "max": 1.0
+          },
+          "service": {
+            "n": 5,
+            "min": 0.9993333333333333,
+            "median": 1.0,
+            "mean": 0.9998666666666667,
+            "stdev": 0.00029814239699998876,
+            "max": 1.0
+          },
+          "end_to_end": {
+            "n": 5,
+            "min": 0.9965,
+            "median": 0.9986666666666667,
+            "mean": 0.9981,
+            "stdev": 0.0012671051872498596,
+            "max": 0.9993333333333333
+          }
+        },
+        "5ms": {
+          "injector_timely": {
+            "n": 5,
+            "min": 1.0,
+            "median": 1.0,
+            "mean": 1.0,
+            "stdev": 0.0,
+            "max": 1.0
+          },
+          "service": {
+            "n": 5,
+            "min": 1.0,
+            "median": 1.0,
+            "mean": 1.0,
+            "stdev": 0.0,
+            "max": 1.0
+          },
+          "end_to_end": {
+            "n": 5,
+            "min": 1.0,
+            "median": 1.0,
+            "mean": 1.0,
+            "stdev": 0.0,
+            "max": 1.0
+          }
+        },
+        "10ms": {
+          "injector_timely": {
+            "n": 5,
+            "min": 1.0,
+            "median": 1.0,
+            "mean": 1.0,
+            "stdev": 0.0,
+            "max": 1.0
+          },
+          "service": {
+            "n": 5,
+            "min": 1.0,
+            "median": 1.0,
+            "mean": 1.0,
+            "stdev": 0.0,
+            "max": 1.0
+          },
+          "end_to_end": {
+            "n": 5,
+            "min": 1.0,
+            "median": 1.0,
+            "mean": 1.0,
+            "stdev": 0.0,
+            "max": 1.0
+          }
+        }
+      },
+      "episodes": [
+        {
+          "episode_id": 1,
+          "evidence_frames": 50,
+          "examined_frames": {
+            "n": 5,
+            "min": 50,
+            "median": 50,
+            "mean": 50,
+            "stdev": 0.0,
+            "max": 50
+          },
+          "dropped_frames": {
+            "n": 5,
+            "min": 0,
+            "median": 0,
+            "mean": 0,
+            "stdev": 0.0,
+            "max": 0
+          },
+          "frac_cov": {
+            "n": 5,
+            "min": 1.0,
+            "median": 1.0,
+            "mean": 1.0,
+            "stdev": 0.0,
+            "max": 1.0
+          },
+          "any_cov_runs": 5,
+          "all_cov_runs": 5,
+          "detected_runs": 5,
+          "alerted_frames": {
+            "n": 5,
+            "min": 50,
+            "median": 50,
+            "mean": 50,
+            "stdev": 0.0,
+            "max": 50
+          }
+        },
+        {
+          "episode_id": 2,
+          "evidence_frames": 50,
+          "examined_frames": {
+            "n": 5,
+            "min": 50,
+            "median": 50,
+            "mean": 50,
+            "stdev": 0.0,
+            "max": 50
+          },
+          "dropped_frames": {
+            "n": 5,
+            "min": 0,
+            "median": 0,
+            "mean": 0,
+            "stdev": 0.0,
+            "max": 0
+          },
+          "frac_cov": {
+            "n": 5,
+            "min": 1.0,
+            "median": 1.0,
+            "mean": 1.0,
+            "stdev": 0.0,
+            "max": 1.0
+          },
+          "any_cov_runs": 5,
+          "all_cov_runs": 5,
+          "detected_runs": 5,
+          "alerted_frames": {
+            "n": 5,
+            "min": 50,
+            "median": 50,
+            "mean": 50,
+            "stdev": 0.0,
+            "max": 50
+          }
+        },
+        {
+          "episode_id": 3,
+          "evidence_frames": 50,
+          "examined_frames": {
+            "n": 5,
+            "min": 50,
+            "median": 50,
+            "mean": 50,
+            "stdev": 0.0,
+            "max": 50
+          },
+          "dropped_frames": {
+            "n": 5,
+            "min": 0,
+            "median": 0,
+            "mean": 0,
+            "stdev": 0.0,
+            "max": 0
+          },
+          "frac_cov": {
+            "n": 5,
+            "min": 1.0,
+            "median": 1.0,
+            "mean": 1.0,
+            "stdev": 0.0,
+            "max": 1.0
+          },
+          "any_cov_runs": 5,
+          "all_cov_runs": 5,
+          "detected_runs": 5,
+          "alerted_frames": {
+            "n": 5,
+            "min": 50,
+            "median": 50,
+            "mean": 50,
+            "stdev": 0.0,
+            "max": 50
+          }
+        }
+      ]
+    },
+    "stall": {
+      "condition": "stall",
+      "repetitions": 5,
+      "all_accounting_pass": true,
+      "attempted": {
+        "n": 5,
+        "min": 6000,
+        "median": 6000,
+        "mean": 6000,
+        "stdev": 0.0,
+        "max": 6000
+      },
+      "unattempted": {
+        "n": 5,
+        "min": 0,
+        "median": 0,
+        "mean": 0,
+        "stdev": 0.0,
+        "max": 0
+      },
+      "enqueued": {
+        "n": 5,
+        "min": 5587,
+        "median": 5593,
+        "mean": 5591.8,
+        "stdev": 2.7748873851023217,
+        "max": 5594
+      },
+      "dropped": {
+        "n": 5,
+        "min": 406,
+        "median": 407,
+        "mean": 408.2,
+        "stdev": 2.7748873851023217,
+        "max": 413
+      },
+      "examined": {
+        "n": 5,
+        "min": 5587,
+        "median": 5593,
+        "mean": 5591.8,
+        "stdev": 2.7748873851023217,
+        "max": 5594
+      },
+      "drop_fraction": {
+        "n": 5,
+        "min": 0.06766666666666667,
+        "median": 0.06783333333333333,
+        "mean": 0.06803333333333333,
+        "stdev": 0.00046248123085038627,
+        "max": 0.06883333333333333
+      },
+      "uncovered_fraction": {
+        "n": 5,
+        "min": 0.06766666666666667,
+        "median": 0.06783333333333333,
+        "mean": 0.06803333333333333,
+        "stdev": 0.00046248123085038627,
+        "max": 0.06883333333333333
+      },
+      "attack_true_positives": {
+        "n": 5,
+        "min": 100,
+        "median": 100,
+        "mean": 100,
+        "stdev": 0.0,
+        "max": 100
+      },
+      "attack_missed": {
+        "n": 5,
+        "min": 50,
+        "median": 50,
+        "mean": 50,
+        "stdev": 0.0,
+        "max": 50
+      },
+      "benign_false_positives": {
+        "n": 5,
+        "min": 0,
+        "median": 0,
+        "mean": 0,
+        "stdev": 0.0,
+        "max": 0
+      },
+      "injector_lateness_median_ns": {
+        "n": 5,
+        "min": 253356.5,
+        "median": 665829.0,
+        "mean": 567691.6,
+        "stdev": 187962.18704748835,
+        "max": 711789.0
+      },
+      "injector_lateness_p99_ns": {
+        "n": 5,
+        "min": 562585,
+        "median": 876350,
+        "mean": 830240,
+        "stdev": 174646.15132175115,
+        "max": 989076
+      },
+      "service_latency_median_ns": {
+        "n": 5,
+        "min": 1748419957.5,
+        "median": 1749033755,
+        "mean": 1751176691.6,
+        "stdev": 4467554.935698292,
+        "max": 1759033212
+      },
+      "service_latency_p99_ns": {
+        "n": 5,
+        "min": 4446783082,
+        "median": 4447390678,
+        "mean": 4448756774.8,
+        "stdev": 2951533.948437609,
+        "max": 4453930694
+      },
+      "end_to_end_latency_median_ns": {
+        "n": 5,
+        "min": 1749141433.0,
+        "median": 1749551488,
+        "mean": 1751789944.5,
+        "stdev": 4531093.737676892,
+        "max": 1759734900
+      },
+      "end_to_end_latency_p99_ns": {
+        "n": 5,
+        "min": 4447445739,
+        "median": 4447834742,
+        "mean": 4449328619,
+        "stdev": 3037973.7974864924,
+        "max": 4454640179
+      },
+      "deadline_coverage": {
+        "1ms": {
+          "injector_timely": {
+            "n": 5,
+            "min": 0.9911666666666666,
+            "median": 0.9956666666666667,
+            "mean": 0.9946666666666667,
+            "stdev": 0.0022204854324123914,
+            "max": 0.9966666666666667
+          },
+          "service": {
+            "n": 5,
+            "min": 0.18883333333333333,
+            "median": 0.19466666666666665,
+            "mean": 0.19569999999999999,
+            "stdev": 0.0055156343444994795,
+            "max": 0.204
+          },
+          "end_to_end": {
+            "n": 5,
+            "min": 0.105,
+            "median": 0.12533333333333332,
+            "mean": 0.12203333333333333,
+            "stdev": 0.010917875251164947,
+            "max": 0.133
+          }
+        },
+        "2ms": {
+          "injector_timely": {
+            "n": 5,
+            "min": 0.9963333333333333,
+            "median": 0.999,
+            "mean": 0.9982,
+            "stdev": 0.0015740958604156846,
+            "max": 0.9996666666666667
+          },
+          "service": {
+            "n": 5,
+            "min": 0.23766666666666666,
+            "median": 0.239,
+            "mean": 0.2388,
+            "stdev": 0.0006603870918719669,
+            "max": 0.23933333333333334
+          },
+          "end_to_end": {
+            "n": 5,
+            "min": 0.2365,
+            "median": 0.23716666666666666,
+            "mean": 0.2377,
+            "stdev": 0.0011510864433221387,
+            "max": 0.23916666666666667
+          }
+        },
+        "5ms": {
+          "injector_timely": {
+            "n": 5,
+            "min": 0.9983333333333333,
+            "median": 0.9995,
+            "mean": 0.9993333333333333,
+            "stdev": 0.0007359800721940005,
+            "max": 1.0
+          },
+          "service": {
+            "n": 5,
+            "min": 0.23866666666666667,
+            "median": 0.23983333333333334,
+            "mean": 0.23956666666666668,
+            "stdev": 0.0005082650227325676,
+            "max": 0.23983333333333334
+          },
+          "end_to_end": {
+            "n": 5,
+            "min": 0.2385,
+            "median": 0.23966666666666667,
+            "mean": 0.2394,
+            "stdev": 0.0005082650227325676,
+            "max": 0.23966666666666667
+          }
+        },
+        "10ms": {
+          "injector_timely": {
+            "n": 5,
+            "min": 0.9998333333333334,
+            "median": 1.0,
+            "mean": 0.9999666666666667,
+            "stdev": 7.453559924998478e-05,
+            "max": 1.0
+          },
+          "service": {
+            "n": 5,
+            "min": 0.2395,
+            "median": 0.2405,
+            "mean": 0.24036666666666667,
+            "stdev": 0.0004915960401250908,
+            "max": 0.24066666666666667
+          },
+          "end_to_end": {
+            "n": 5,
+            "min": 0.23933333333333334,
+            "median": 0.2405,
+            "mean": 0.24023333333333333,
+            "stdev": 0.0005082650227325568,
+            "max": 0.2405
+          }
+        }
+      },
+      "episodes": [
+        {
+          "episode_id": 1,
+          "evidence_frames": 50,
+          "examined_frames": {
+            "n": 5,
+            "min": 50,
+            "median": 50,
+            "mean": 50,
+            "stdev": 0.0,
+            "max": 50
+          },
+          "dropped_frames": {
+            "n": 5,
+            "min": 0,
+            "median": 0,
+            "mean": 0,
+            "stdev": 0.0,
+            "max": 0
+          },
+          "frac_cov": {
+            "n": 5,
+            "min": 1.0,
+            "median": 1.0,
+            "mean": 1.0,
+            "stdev": 0.0,
+            "max": 1.0
+          },
+          "any_cov_runs": 5,
+          "all_cov_runs": 5,
+          "detected_runs": 5,
+          "alerted_frames": {
+            "n": 5,
+            "min": 50,
+            "median": 50,
+            "mean": 50,
+            "stdev": 0.0,
+            "max": 50
+          }
+        },
+        {
+          "episode_id": 2,
+          "evidence_frames": 50,
+          "examined_frames": {
+            "n": 5,
+            "min": 50,
+            "median": 50,
+            "mean": 50,
+            "stdev": 0.0,
+            "max": 50
+          },
+          "dropped_frames": {
+            "n": 5,
+            "min": 0,
+            "median": 0,
+            "mean": 0,
+            "stdev": 0.0,
+            "max": 0
+          },
+          "frac_cov": {
+            "n": 5,
+            "min": 1.0,
+            "median": 1.0,
+            "mean": 1.0,
+            "stdev": 0.0,
+            "max": 1.0
+          },
+          "any_cov_runs": 5,
+          "all_cov_runs": 5,
+          "detected_runs": 5,
+          "alerted_frames": {
+            "n": 5,
+            "min": 50,
+            "median": 50,
+            "mean": 50,
+            "stdev": 0.0,
+            "max": 50
+          }
+        },
+        {
+          "episode_id": 3,
+          "evidence_frames": 50,
+          "examined_frames": {
+            "n": 5,
+            "min": 0,
+            "median": 0,
+            "mean": 0,
+            "stdev": 0.0,
+            "max": 0
+          },
+          "dropped_frames": {
+            "n": 5,
+            "min": 50,
+            "median": 50,
+            "mean": 50,
+            "stdev": 0.0,
+            "max": 50
+          },
+          "frac_cov": {
+            "n": 5,
+            "min": 0.0,
+            "median": 0.0,
+            "mean": 0.0,
+            "stdev": 0.0,
+            "max": 0.0
+          },
+          "any_cov_runs": 0,
+          "all_cov_runs": 0,
+          "detected_runs": 0,
+          "alerted_frames": {
+            "n": 5,
+            "min": 0,
+            "median": 0,
+            "mean": 0,
+            "stdev": 0.0,
+            "max": 0
+          }
+        }
+      ]
+    }
+  },
+  "runs": [
+    {
+      "condition": "baseline",
+      "injector_log": "host/results/inj_base_01.csv",
+      "monitor_log": "host/results/mon_base_01.csv",
+      "trace_frames": 6000,
+      "injector_attempted": 6000,
+      "injector_unattempted": 0,
+      "injector_enqueued": 6000,
+      "injector_dropped": 0,
+      "monitor_examined": 6000,
+      "uncovered_frames": 0,
+      "drop_fraction": 0.0,
+      "uncovered_fraction": 0.0,
+      "observed_examined_fraction": 1.0,
+      "injector_timely_period_ns": 1000000,
+      "injector_timely_period_coverage": 0.9971666666666666,
+      "attack_frames": 150,
+      "attack_true_positives": 150,
+      "attack_missed": 0,
+      "attack_dropped": 0,
+      "attack_unattempted": 0,
+      "attack_missed_examined": 0,
+      "benign_false_positives": 0,
+      "dropped_sequence_range": null,
+      "dropped_attack_sequences": [],
+      "injector_lateness_ns": {
+        "count": 6000,
+        "min": 8551,
+        "median": 405811.0,
+        "p95": 550525,
+        "p99": 810815,
+        "max": 1985602
+      },
+      "service_latency_ns": {
+        "count": 6000,
+        "min": 1061,
+        "median": 765420.0,
+        "p95": 1065069,
+        "p99": 1265727,
+        "max": 2839964
+      },
+      "end_to_end_latency_ns": {
+        "count": 6000,
+        "min": 21317,
+        "median": 1354579.0,
+        "p95": 1487937,
+        "p99": 1685501,
+        "max": 3288761
+      },
+      "deadline_coverage": {
+        "1ms": {
+          "deadline_ns": 1000000,
+          "injector_timely": 0.9971666666666666,
+          "service": 0.8488333333333333,
+          "end_to_end": 0.483
+        },
+        "2ms": {
+          "deadline_ns": 2000000,
+          "injector_timely": 1.0,
+          "service": 0.9993333333333333,
+          "end_to_end": 0.9965
+        },
+        "5ms": {
+          "deadline_ns": 5000000,
+          "injector_timely": 1.0,
+          "service": 1.0,
+          "end_to_end": 1.0
+        },
+        "10ms": {
+          "deadline_ns": 10000000,
+          "injector_timely": 1.0,
+          "service": 1.0,
+          "end_to_end": 1.0
+        }
+      },
+      "episodes": [
+        {
+          "episode_id": 1,
+          "attack_type": "unexpected_can_id",
+          "start_trace_seq": 1200,
+          "end_trace_seq": 1249,
+          "evidence_frames": 50,
+          "attempted_frames": 50,
+          "unattempted_frames": 0,
+          "enqueued_frames": 50,
+          "dropped_frames": 0,
+          "examined_frames": 50,
+          "frac_cov": 1.0,
+          "any_cov": true,
+          "all_cov": true,
+          "detected": true,
+          "alerted_frames": 50,
+          "deadline_coverage": {
+            "1ms": {
+              "injector_timely": 1.0,
+              "service": 0.7,
+              "end_to_end": 0.3
+            },
+            "2ms": {
+              "injector_timely": 1.0,
+              "service": 1.0,
+              "end_to_end": 1.0
+            },
+            "5ms": {
+              "injector_timely": 1.0,
+              "service": 1.0,
+              "end_to_end": 1.0
+            },
+            "10ms": {
+              "injector_timely": 1.0,
+              "service": 1.0,
+              "end_to_end": 1.0
+            }
+          }
+        },
+        {
+          "episode_id": 2,
+          "attack_type": "unexpected_can_id",
+          "start_trace_seq": 3000,
+          "end_trace_seq": 3049,
+          "evidence_frames": 50,
+          "attempted_frames": 50,
+          "unattempted_frames": 0,
+          "enqueued_frames": 50,
+          "dropped_frames": 0,
+          "examined_frames": 50,
+          "frac_cov": 1.0,
+          "any_cov": true,
+          "all_cov": true,
+          "detected": true,
+          "alerted_frames": 50,
+          "deadline_coverage": {
+            "1ms": {
+              "injector_timely": 1.0,
+              "service": 0.88,
+              "end_to_end": 0.58
+            },
+            "2ms": {
+              "injector_timely": 1.0,
+              "service": 1.0,
+              "end_to_end": 1.0
+            },
+            "5ms": {
+              "injector_timely": 1.0,
+              "service": 1.0,
+              "end_to_end": 1.0
+            },
+            "10ms": {
+              "injector_timely": 1.0,
+              "service": 1.0,
+              "end_to_end": 1.0
+            }
+          }
+        },
+        {
+          "episode_id": 3,
+          "attack_type": "unexpected_can_id",
+          "start_trace_seq": 4800,
+          "end_trace_seq": 4849,
+          "evidence_frames": 50,
+          "attempted_frames": 50,
+          "unattempted_frames": 0,
+          "enqueued_frames": 50,
+          "dropped_frames": 0,
+          "examined_frames": 50,
+          "frac_cov": 1.0,
+          "any_cov": true,
+          "all_cov": true,
+          "detected": true,
+          "alerted_frames": 50,
+          "deadline_coverage": {
+            "1ms": {
+              "injector_timely": 1.0,
+              "service": 0.84,
+              "end_to_end": 0.66
+            },
+            "2ms": {
+              "injector_timely": 1.0,
+              "service": 1.0,
+              "end_to_end": 1.0
+            },
+            "5ms": {
+              "injector_timely": 1.0,
+              "service": 1.0,
+              "end_to_end": 1.0
+            },
+            "10ms": {
+              "injector_timely": 1.0,
+              "service": 1.0,
+              "end_to_end": 1.0
+            }
+          }
+        }
+      ],
+      "accounting_pass": true,
+      "run_id": "base_01"
+    },
+    {
+      "condition": "baseline",
+      "injector_log": "host/results/inj_base_02.csv",
+      "monitor_log": "host/results/mon_base_02.csv",
+      "trace_frames": 6000,
+      "injector_attempted": 6000,
+      "injector_unattempted": 0,
+      "injector_enqueued": 6000,
+      "injector_dropped": 0,
+      "monitor_examined": 6000,
+      "uncovered_frames": 0,
+      "drop_fraction": 0.0,
+      "uncovered_fraction": 0.0,
+      "observed_examined_fraction": 1.0,
+      "injector_timely_period_ns": 1000000,
+      "injector_timely_period_coverage": 0.998,
+      "attack_frames": 150,
+      "attack_true_positives": 150,
+      "attack_missed": 0,
+      "attack_dropped": 0,
+      "attack_unattempted": 0,
+      "attack_missed_examined": 0,
+      "benign_false_positives": 0,
+      "dropped_sequence_range": null,
+      "dropped_attack_sequences": [],
+      "injector_lateness_ns": {
+        "count": 6000,
+        "min": 12095,
+        "median": 555361.0,
+        "p95": 686878,
+        "p99": 808740,
+        "max": 1201937
+      },
+      "service_latency_ns": {
+        "count": 6000,
+        "min": 469,
+        "median": 796751.5,
+        "p95": 1075927,
+        "p99": 1174317,
+        "max": 1572583
+      },
+      "end_to_end_latency_ns": {
+        "count": 6000,
+        "min": 89757,
+        "median": 1497465.5,
+        "p95": 1646342,
+        "p99": 1750358,
+        "max": 2564420
+      },
+      "deadline_coverage": {
+        "1ms": {
+          "deadline_ns": 1000000,
+          "injector_timely": 0.998,
+          "service": 0.803,
+          "end_to_end": 0.48033333333333333
+        },
+        "2ms": {
+          "deadline_ns": 2000000,
+          "injector_timely": 1.0,
+          "service": 1.0,
+          "end_to_end": 0.9993333333333333
+        },
+        "5ms": {
+          "deadline_ns": 5000000,
+          "injector_timely": 1.0,
+          "service": 1.0,
+          "end_to_end": 1.0
+        },
+        "10ms": {
+          "deadline_ns": 10000000,
+          "injector_timely": 1.0,
+          "service": 1.0,
+          "end_to_end": 1.0
+        }
+      },
+      "episodes": [
+        {
+          "episode_id": 1,
+          "attack_type": "unexpected_can_id",
+          "start_trace_seq": 1200,
+          "end_trace_seq": 1249,
+          "evidence_frames": 50,
+          "attempted_frames": 50,
+          "unattempted_frames": 0,
+          "enqueued_frames": 50,
+          "dropped_frames": 0,
+          "examined_frames": 50,
+          "frac_cov": 1.0,
+          "any_cov": true,
+          "all_cov": true,
+          "detected": true,
+          "alerted_frames": 50,
+          "deadline_coverage": {
+            "1ms": {
+              "injector_timely": 1.0,
+              "service": 0.74,
+              "end_to_end": 0.36
+            },
+            "2ms": {
+              "injector_timely": 1.0,
+              "service": 1.0,
+              "end_to_end": 1.0
+            },
+            "5ms": {
+              "injector_timely": 1.0,
+              "service": 1.0,
+              "end_to_end": 1.0
+            },
+            "10ms": {
+              "injector_timely": 1.0,
+              "service": 1.0,
+              "end_to_end": 1.0
+            }
+          }
+        },
+        {
+          "episode_id": 2,
+          "attack_type": "unexpected_can_id",
+          "start_trace_seq": 3000,
+          "end_trace_seq": 3049,
+          "evidence_frames": 50,
+          "attempted_frames": 50,
+          "unattempted_frames": 0,
+          "enqueued_frames": 50,
+          "dropped_frames": 0,
+          "examined_frames": 50,
+          "frac_cov": 1.0,
+          "any_cov": true,
+          "all_cov": true,
+          "detected": true,
+          "alerted_frames": 50,
+          "deadline_coverage": {
+            "1ms": {
+              "injector_timely": 1.0,
+              "service": 0.78,
+              "end_to_end": 0.46
+            },
+            "2ms": {
+              "injector_timely": 1.0,
+              "service": 1.0,
+              "end_to_end": 1.0
+            },
+            "5ms": {
+              "injector_timely": 1.0,
+              "service": 1.0,
+              "end_to_end": 1.0
+            },
+            "10ms": {
+              "injector_timely": 1.0,
+              "service": 1.0,
+              "end_to_end": 1.0
+            }
+          }
+        },
+        {
+          "episode_id": 3,
+          "attack_type": "unexpected_can_id",
+          "start_trace_seq": 4800,
+          "end_trace_seq": 4849,
+          "evidence_frames": 50,
+          "attempted_frames": 50,
+          "unattempted_frames": 0,
+          "enqueued_frames": 50,
+          "dropped_frames": 0,
+          "examined_frames": 50,
+          "frac_cov": 1.0,
+          "any_cov": true,
+          "all_cov": true,
+          "detected": true,
+          "alerted_frames": 50,
+          "deadline_coverage": {
+            "1ms": {
+              "injector_timely": 1.0,
+              "service": 0.74,
+              "end_to_end": 0.38
+            },
+            "2ms": {
+              "injector_timely": 1.0,
+              "service": 1.0,
+              "end_to_end": 1.0
+            },
+            "5ms": {
+              "injector_timely": 1.0,
+              "service": 1.0,
+              "end_to_end": 1.0
+            },
+            "10ms": {
+              "injector_timely": 1.0,
+              "service": 1.0,
+              "end_to_end": 1.0
+            }
+          }
+        }
+      ],
+      "accounting_pass": true,
+      "run_id": "base_02"
+    },
+    {
+      "condition": "baseline",
+      "injector_log": "host/results/inj_base_03.csv",
+      "monitor_log": "host/results/mon_base_03.csv",
+      "trace_frames": 6000,
+      "injector_attempted": 6000,
+      "injector_unattempted": 0,
+      "injector_enqueued": 6000,
+      "injector_dropped": 0,
+      "monitor_examined": 6000,
+      "uncovered_frames": 0,
+      "drop_fraction": 0.0,
+      "uncovered_fraction": 0.0,
+      "observed_examined_fraction": 1.0,
+      "injector_timely_period_ns": 1000000,
+      "injector_timely_period_coverage": 0.9983333333333333,
+      "attack_frames": 150,
+      "attack_true_positives": 150,
+      "attack_missed": 0,
+      "attack_dropped": 0,
+      "attack_unattempted": 0,
+      "attack_missed_examined": 0,
+      "benign_false_positives": 0,
+      "dropped_sequence_range": null,
+      "dropped_attack_sequences": [],
+      "injector_lateness_ns": {
+        "count": 6000,
+        "min": 26079,
+        "median": 591358.5,
+        "p95": 727501,
+        "p99": 829354,
+        "max": 1473538
+      },
+      "service_latency_ns": {
+        "count": 6000,
+        "min": 353,
+        "median": 508672.5,
+        "p95": 1081201,
+        "p99": 1178740,
+        "max": 1580035
+      },
+      "end_to_end_latency_ns": {
+        "count": 6000,
+        "min": 50018,
+        "median": 1020830.5,
+        "p95": 1687143,
+        "p99": 1797134,
+        "max": 2233502
+      },
+      "deadline_coverage": {
+        "1ms": {
+          "deadline_ns": 1000000,
+          "injector_timely": 0.9983333333333333,
+          "service": 0.8151666666666667,
+          "end_to_end": 0.49933333333333335
+        },
+        "2ms": {
+          "deadline_ns": 2000000,
+          "injector_timely": 1.0,
+          "service": 1.0,
+          "end_to_end": 0.999
+        },
+        "5ms": {
+          "deadline_ns": 5000000,
+          "injector_timely": 1.0,
+          "service": 1.0,
+          "end_to_end": 1.0
+        },
+        "10ms": {
+          "deadline_ns": 10000000,
+          "injector_timely": 1.0,
+          "service": 1.0,
+          "end_to_end": 1.0
+        }
+      },
+      "episodes": [
+        {
+          "episode_id": 1,
+          "attack_type": "unexpected_can_id",
+          "start_trace_seq": 1200,
+          "end_trace_seq": 1249,
+          "evidence_frames": 50,
+          "attempted_frames": 50,
+          "unattempted_frames": 0,
+          "enqueued_frames": 50,
+          "dropped_frames": 0,
+          "examined_frames": 50,
+          "frac_cov": 1.0,
+          "any_cov": true,
+          "all_cov": true,
+          "detected": true,
+          "alerted_frames": 50,
+          "deadline_coverage": {
+            "1ms": {
+              "injector_timely": 1.0,
+              "service": 0.84,
+              "end_to_end": 0.5
+            },
+            "2ms": {
+              "injector_timely": 1.0,
+              "service": 1.0,
+              "end_to_end": 1.0
+            },
+            "5ms": {
+              "injector_timely": 1.0,
+              "service": 1.0,
+              "end_to_end": 1.0
+            },
+            "10ms": {
+              "injector_timely": 1.0,
+              "service": 1.0,
+              "end_to_end": 1.0
+            }
+          }
+        },
+        {
+          "episode_id": 2,
+          "attack_type": "unexpected_can_id",
+          "start_trace_seq": 3000,
+          "end_trace_seq": 3049,
+          "evidence_frames": 50,
+          "attempted_frames": 50,
+          "unattempted_frames": 0,
+          "enqueued_frames": 50,
+          "dropped_frames": 0,
+          "examined_frames": 50,
+          "frac_cov": 1.0,
+          "any_cov": true,
+          "all_cov": true,
+          "detected": true,
+          "alerted_frames": 50,
+          "deadline_coverage": {
+            "1ms": {
+              "injector_timely": 1.0,
+              "service": 0.84,
+              "end_to_end": 0.66
+            },
+            "2ms": {
+              "injector_timely": 1.0,
+              "service": 1.0,
+              "end_to_end": 1.0
+            },
+            "5ms": {
+              "injector_timely": 1.0,
+              "service": 1.0,
+              "end_to_end": 1.0
+            },
+            "10ms": {
+              "injector_timely": 1.0,
+              "service": 1.0,
+              "end_to_end": 1.0
+            }
+          }
+        },
+        {
+          "episode_id": 3,
+          "attack_type": "unexpected_can_id",
+          "start_trace_seq": 4800,
+          "end_trace_seq": 4849,
+          "evidence_frames": 50,
+          "attempted_frames": 50,
+          "unattempted_frames": 0,
+          "enqueued_frames": 50,
+          "dropped_frames": 0,
+          "examined_frames": 50,
+          "frac_cov": 1.0,
+          "any_cov": true,
+          "all_cov": true,
+          "detected": true,
+          "alerted_frames": 50,
+          "deadline_coverage": {
+            "1ms": {
+              "injector_timely": 1.0,
+              "service": 0.84,
+              "end_to_end": 0.46
+            },
+            "2ms": {
+              "injector_timely": 1.0,
+              "service": 1.0,
+              "end_to_end": 1.0
+            },
+            "5ms": {
+              "injector_timely": 1.0,
+              "service": 1.0,
+              "end_to_end": 1.0
+            },
+            "10ms": {
+              "injector_timely": 1.0,
+              "service": 1.0,
+              "end_to_end": 1.0
+            }
+          }
+        }
+      ],
+      "accounting_pass": true,
+      "run_id": "base_03"
+    },
+    {
+      "condition": "baseline",
+      "injector_log": "host/results/inj_base_04.csv",
+      "monitor_log": "host/results/mon_base_04.csv",
+      "trace_frames": 6000,
+      "injector_attempted": 6000,
+      "injector_unattempted": 0,
+      "injector_enqueued": 6000,
+      "injector_dropped": 0,
+      "monitor_examined": 6000,
+      "uncovered_frames": 0,
+      "drop_fraction": 0.0,
+      "uncovered_fraction": 0.0,
+      "observed_examined_fraction": 1.0,
+      "injector_timely_period_ns": 1000000,
+      "injector_timely_period_coverage": 0.9916666666666667,
+      "attack_frames": 150,
+      "attack_true_positives": 150,
+      "attack_missed": 0,
+      "attack_dropped": 0,
+      "attack_unattempted": 0,
+      "attack_missed_examined": 0,
+      "benign_false_positives": 0,
+      "dropped_sequence_range": null,
+      "dropped_attack_sequences": [],
+      "injector_lateness_ns": {
+        "count": 6000,
+        "min": 1112,
+        "median": 708726.5,
+        "p95": 841759,
+        "p99": 974796,
+        "max": 1443490
+      },
+      "service_latency_ns": {
+        "count": 6000,
+        "min": 299,
+        "median": 151070.5,
+        "p95": 1070671,
+        "p99": 1169638,
+        "max": 1681874
+      },
+      "end_to_end_latency_ns": {
+        "count": 6000,
+        "min": 36260,
+        "median": 846589.5,
+        "p95": 1800727,
+        "p99": 1896871,
+        "max": 2754552
+      },
+      "deadline_coverage": {
+        "1ms": {
+          "deadline_ns": 1000000,
+          "injector_timely": 0.9916666666666667,
+          "service": 0.8295,
+          "end_to_end": 0.5363333333333333
+        },
+        "2ms": {
+          "deadline_ns": 2000000,
+          "injector_timely": 1.0,
+          "service": 1.0,
+          "end_to_end": 0.997
+        },
+        "5ms": {
+          "deadline_ns": 5000000,
+          "injector_timely": 1.0,
+          "service": 1.0,
+          "end_to_end": 1.0
+        },
+        "10ms": {
+          "deadline_ns": 10000000,
+          "injector_timely": 1.0,
+          "service": 1.0,
+          "end_to_end": 1.0
+        }
+      },
+      "episodes": [
+        {
+          "episode_id": 1,
+          "attack_type": "unexpected_can_id",
+          "start_trace_seq": 1200,
+          "end_trace_seq": 1249,
+          "evidence_frames": 50,
+          "attempted_frames": 50,
+          "unattempted_frames": 0,
+          "enqueued_frames": 50,
+          "dropped_frames": 0,
+          "examined_frames": 50,
+          "frac_cov": 1.0,
+          "any_cov": true,
+          "all_cov": true,
+          "detected": true,
+          "alerted_frames": 50,
+          "deadline_coverage": {
+            "1ms": {
+              "injector_timely": 1.0,
+              "service": 0.8,
+              "end_to_end": 0.56
+            },
+            "2ms": {
+              "injector_timely": 1.0,
+              "service": 1.0,
+              "end_to_end": 1.0
+            },
+            "5ms": {
+              "injector_timely": 1.0,
+              "service": 1.0,
+              "end_to_end": 1.0
+            },
+            "10ms": {
+              "injector_timely": 1.0,
+              "service": 1.0,
+              "end_to_end": 1.0
+            }
+          }
+        },
+        {
+          "episode_id": 2,
+          "attack_type": "unexpected_can_id",
+          "start_trace_seq": 3000,
+          "end_trace_seq": 3049,
+          "evidence_frames": 50,
+          "attempted_frames": 50,
+          "unattempted_frames": 0,
+          "enqueued_frames": 50,
+          "dropped_frames": 0,
+          "examined_frames": 50,
+          "frac_cov": 1.0,
+          "any_cov": true,
+          "all_cov": true,
+          "detected": true,
+          "alerted_frames": 50,
+          "deadline_coverage": {
+            "1ms": {
+              "injector_timely": 1.0,
+              "service": 0.88,
+              "end_to_end": 0.64
+            },
+            "2ms": {
+              "injector_timely": 1.0,
+              "service": 1.0,
+              "end_to_end": 1.0
+            },
+            "5ms": {
+              "injector_timely": 1.0,
+              "service": 1.0,
+              "end_to_end": 1.0
+            },
+            "10ms": {
+              "injector_timely": 1.0,
+              "service": 1.0,
+              "end_to_end": 1.0
+            }
+          }
+        },
+        {
+          "episode_id": 3,
+          "attack_type": "unexpected_can_id",
+          "start_trace_seq": 4800,
+          "end_trace_seq": 4849,
+          "evidence_frames": 50,
+          "attempted_frames": 50,
+          "unattempted_frames": 0,
+          "enqueued_frames": 50,
+          "dropped_frames": 0,
+          "examined_frames": 50,
+          "frac_cov": 1.0,
+          "any_cov": true,
+          "all_cov": true,
+          "detected": true,
+          "alerted_frames": 50,
+          "deadline_coverage": {
+            "1ms": {
+              "injector_timely": 1.0,
+              "service": 0.98,
+              "end_to_end": 0.72
+            },
+            "2ms": {
+              "injector_timely": 1.0,
+              "service": 1.0,
+              "end_to_end": 1.0
+            },
+            "5ms": {
+              "injector_timely": 1.0,
+              "service": 1.0,
+              "end_to_end": 1.0
+            },
+            "10ms": {
+              "injector_timely": 1.0,
+              "service": 1.0,
+              "end_to_end": 1.0
+            }
+          }
+        }
+      ],
+      "accounting_pass": true,
+      "run_id": "base_04"
+    },
+    {
+      "condition": "baseline",
+      "injector_log": "host/results/inj_base_05.csv",
+      "monitor_log": "host/results/mon_base_05.csv",
+      "trace_frames": 6000,
+      "injector_attempted": 6000,
+      "injector_unattempted": 0,
+      "injector_enqueued": 6000,
+      "injector_dropped": 0,
+      "monitor_examined": 6000,
+      "uncovered_frames": 0,
+      "drop_fraction": 0.0,
+      "uncovered_fraction": 0.0,
+      "observed_examined_fraction": 1.0,
+      "injector_timely_period_ns": 1000000,
+      "injector_timely_period_coverage": 0.999,
+      "attack_frames": 150,
+      "attack_true_positives": 150,
+      "attack_missed": 0,
+      "attack_dropped": 0,
+      "attack_unattempted": 0,
+      "attack_missed_examined": 0,
+      "benign_false_positives": 0,
+      "dropped_sequence_range": null,
+      "dropped_attack_sequences": [],
+      "injector_lateness_ns": {
+        "count": 6000,
+        "min": 17283,
+        "median": 488600.5,
+        "p95": 616647,
+        "p99": 748030,
+        "max": 1170348
+      },
+      "service_latency_ns": {
+        "count": 6000,
+        "min": 249,
+        "median": 270944.5,
+        "p95": 1071062,
+        "p99": 1178800,
+        "max": 1838826
+      },
+      "end_to_end_latency_ns": {
+        "count": 6000,
+        "min": 174655,
+        "median": 759647.5,
+        "p95": 1576944,
+        "p99": 1691149,
+        "max": 2580291
+      },
+      "deadline_coverage": {
+        "1ms": {
+          "deadline_ns": 1000000,
+          "injector_timely": 0.999,
+          "service": 0.8163333333333334,
+          "end_to_end": 0.5058333333333334
+        },
+        "2ms": {
+          "deadline_ns": 2000000,
+          "injector_timely": 1.0,
+          "service": 1.0,
+          "end_to_end": 0.9986666666666667
+        },
+        "5ms": {
+          "deadline_ns": 5000000,
+          "injector_timely": 1.0,
+          "service": 1.0,
+          "end_to_end": 1.0
+        },
+        "10ms": {
+          "deadline_ns": 10000000,
+          "injector_timely": 1.0,
+          "service": 1.0,
+          "end_to_end": 1.0
+        }
+      },
+      "episodes": [
+        {
+          "episode_id": 1,
+          "attack_type": "unexpected_can_id",
+          "start_trace_seq": 1200,
+          "end_trace_seq": 1249,
+          "evidence_frames": 50,
+          "attempted_frames": 50,
+          "unattempted_frames": 0,
+          "enqueued_frames": 50,
+          "dropped_frames": 0,
+          "examined_frames": 50,
+          "frac_cov": 1.0,
+          "any_cov": true,
+          "all_cov": true,
+          "detected": true,
+          "alerted_frames": 50,
+          "deadline_coverage": {
+            "1ms": {
+              "injector_timely": 1.0,
+              "service": 0.82,
+              "end_to_end": 0.42
+            },
+            "2ms": {
+              "injector_timely": 1.0,
+              "service": 1.0,
+              "end_to_end": 1.0
+            },
+            "5ms": {
+              "injector_timely": 1.0,
+              "service": 1.0,
+              "end_to_end": 1.0
+            },
+            "10ms": {
+              "injector_timely": 1.0,
+              "service": 1.0,
+              "end_to_end": 1.0
+            }
+          }
+        },
+        {
+          "episode_id": 2,
+          "attack_type": "unexpected_can_id",
+          "start_trace_seq": 3000,
+          "end_trace_seq": 3049,
+          "evidence_frames": 50,
+          "attempted_frames": 50,
+          "unattempted_frames": 0,
+          "enqueued_frames": 50,
+          "dropped_frames": 0,
+          "examined_frames": 50,
+          "frac_cov": 1.0,
+          "any_cov": true,
+          "all_cov": true,
+          "detected": true,
+          "alerted_frames": 50,
+          "deadline_coverage": {
+            "1ms": {
+              "injector_timely": 1.0,
+              "service": 0.78,
+              "end_to_end": 0.56
+            },
+            "2ms": {
+              "injector_timely": 1.0,
+              "service": 1.0,
+              "end_to_end": 1.0
+            },
+            "5ms": {
+              "injector_timely": 1.0,
+              "service": 1.0,
+              "end_to_end": 1.0
+            },
+            "10ms": {
+              "injector_timely": 1.0,
+              "service": 1.0,
+              "end_to_end": 1.0
+            }
+          }
+        },
+        {
+          "episode_id": 3,
+          "attack_type": "unexpected_can_id",
+          "start_trace_seq": 4800,
+          "end_trace_seq": 4849,
+          "evidence_frames": 50,
+          "attempted_frames": 50,
+          "unattempted_frames": 0,
+          "enqueued_frames": 50,
+          "dropped_frames": 0,
+          "examined_frames": 50,
+          "frac_cov": 1.0,
+          "any_cov": true,
+          "all_cov": true,
+          "detected": true,
+          "alerted_frames": 50,
+          "deadline_coverage": {
+            "1ms": {
+              "injector_timely": 1.0,
+              "service": 0.82,
+              "end_to_end": 0.64
+            },
+            "2ms": {
+              "injector_timely": 1.0,
+              "service": 1.0,
+              "end_to_end": 1.0
+            },
+            "5ms": {
+              "injector_timely": 1.0,
+              "service": 1.0,
+              "end_to_end": 1.0
+            },
+            "10ms": {
+              "injector_timely": 1.0,
+              "service": 1.0,
+              "end_to_end": 1.0
+            }
+          }
+        }
+      ],
+      "accounting_pass": true,
+      "run_id": "base_05"
+    },
+    {
+      "condition": "stall",
+      "injector_log": "host/results/inj_stall_01.csv",
+      "monitor_log": "host/results/mon_stall_01.csv",
+      "trace_frames": 6000,
+      "injector_attempted": 6000,
+      "injector_unattempted": 0,
+      "injector_enqueued": 5587,
+      "injector_dropped": 413,
+      "monitor_examined": 5587,
+      "uncovered_frames": 413,
+      "drop_fraction": 0.06883333333333333,
+      "uncovered_fraction": 0.06883333333333333,
+      "observed_examined_fraction": 0.9311666666666667,
+      "injector_timely_period_ns": 1000000,
+      "injector_timely_period_coverage": 0.9938333333333333,
+      "attack_frames": 150,
+      "attack_true_positives": 100,
+      "attack_missed": 50,
+      "attack_dropped": 50,
+      "attack_unattempted": 0,
+      "attack_missed_examined": 0,
+      "benign_false_positives": 0,
+      "dropped_sequence_range": [
+        4595,
+        5007
+      ],
+      "dropped_attack_sequences": [
+        4800,
+        4801,
+        4802,
+        4803,
+        4804,
+        4805,
+        4806,
+        4807,
+        4808,
+        4809,
+        4810,
+        4811,
+        4812,
+        4813,
+        4814,
+        4815,
+        4816,
+        4817,
+        4818,
+        4819,
+        4820,
+        4821,
+        4822,
+        4823,
+        4824,
+        4825,
+        4826,
+        4827,
+        4828,
+        4829,
+        4830,
+        4831,
+        4832,
+        4833,
+        4834,
+        4835,
+        4836,
+        4837,
+        4838,
+        4839,
+        4840,
+        4841,
+        4842,
+        4843,
+        4844,
+        4845,
+        4846,
+        4847,
+        4848,
+        4849
+      ],
+      "injector_lateness_ns": {
+        "count": 6000,
+        "min": 9578,
+        "median": 672728.5,
+        "p95": 801122,
+        "p99": 964173,
+        "max": 2389180
+      },
+      "service_latency_ns": {
+        "count": 5587,
+        "min": 948,
+        "median": 1759033212,
+        "p95": 4234044581,
+        "p99": 4453930694,
+        "max": 4508933534
+      },
+      "end_to_end_latency_ns": {
+        "count": 5587,
+        "min": 19434,
+        "median": 1759734900,
+        "p95": 4234711074,
+        "p99": 4454640179,
+        "max": 4509637577
+      },
+      "deadline_coverage": {
+        "1ms": {
+          "deadline_ns": 1000000,
+          "injector_timely": 0.9938333333333333,
+          "service": 0.204,
+          "end_to_end": 0.133
+        },
+        "2ms": {
+          "deadline_ns": 2000000,
+          "injector_timely": 0.9996666666666667,
+          "service": 0.23766666666666666,
+          "end_to_end": 0.2365
+        },
+        "5ms": {
+          "deadline_ns": 5000000,
+          "injector_timely": 1.0,
+          "service": 0.23866666666666667,
+          "end_to_end": 0.2385
+        },
+        "10ms": {
+          "deadline_ns": 10000000,
+          "injector_timely": 1.0,
+          "service": 0.2395,
+          "end_to_end": 0.23933333333333334
+        }
+      },
+      "episodes": [
+        {
+          "episode_id": 1,
+          "attack_type": "unexpected_can_id",
+          "start_trace_seq": 1200,
+          "end_trace_seq": 1249,
+          "evidence_frames": 50,
+          "attempted_frames": 50,
+          "unattempted_frames": 0,
+          "enqueued_frames": 50,
+          "dropped_frames": 0,
+          "examined_frames": 50,
+          "frac_cov": 1.0,
+          "any_cov": true,
+          "all_cov": true,
+          "detected": true,
+          "alerted_frames": 50,
+          "deadline_coverage": {
+            "1ms": {
+              "injector_timely": 0.98,
+              "service": 0.0,
+              "end_to_end": 0.0
+            },
+            "2ms": {
+              "injector_timely": 1.0,
+              "service": 0.0,
+              "end_to_end": 0.0
+            },
+            "5ms": {
+              "injector_timely": 1.0,
+              "service": 0.0,
+              "end_to_end": 0.0
+            },
+            "10ms": {
+              "injector_timely": 1.0,
+              "service": 0.0,
+              "end_to_end": 0.0
+            }
+          }
+        },
+        {
+          "episode_id": 2,
+          "attack_type": "unexpected_can_id",
+          "start_trace_seq": 3000,
+          "end_trace_seq": 3049,
+          "evidence_frames": 50,
+          "attempted_frames": 50,
+          "unattempted_frames": 0,
+          "enqueued_frames": 50,
+          "dropped_frames": 0,
+          "examined_frames": 50,
+          "frac_cov": 1.0,
+          "any_cov": true,
+          "all_cov": true,
+          "detected": true,
+          "alerted_frames": 50,
+          "deadline_coverage": {
+            "1ms": {
+              "injector_timely": 1.0,
+              "service": 0.0,
+              "end_to_end": 0.0
+            },
+            "2ms": {
+              "injector_timely": 1.0,
+              "service": 0.0,
+              "end_to_end": 0.0
+            },
+            "5ms": {
+              "injector_timely": 1.0,
+              "service": 0.0,
+              "end_to_end": 0.0
+            },
+            "10ms": {
+              "injector_timely": 1.0,
+              "service": 0.0,
+              "end_to_end": 0.0
+            }
+          }
+        },
+        {
+          "episode_id": 3,
+          "attack_type": "unexpected_can_id",
+          "start_trace_seq": 4800,
+          "end_trace_seq": 4849,
+          "evidence_frames": 50,
+          "attempted_frames": 50,
+          "unattempted_frames": 0,
+          "enqueued_frames": 0,
+          "dropped_frames": 50,
+          "examined_frames": 0,
+          "frac_cov": 0.0,
+          "any_cov": false,
+          "all_cov": false,
+          "detected": false,
+          "alerted_frames": 0,
+          "deadline_coverage": {
+            "1ms": {
+              "injector_timely": 0.98,
+              "service": 0.0,
+              "end_to_end": 0.0
+            },
+            "2ms": {
+              "injector_timely": 1.0,
+              "service": 0.0,
+              "end_to_end": 0.0
+            },
+            "5ms": {
+              "injector_timely": 1.0,
+              "service": 0.0,
+              "end_to_end": 0.0
+            },
+            "10ms": {
+              "injector_timely": 1.0,
+              "service": 0.0,
+              "end_to_end": 0.0
+            }
+          }
+        }
+      ],
+      "accounting_pass": true,
+      "run_id": "stall_01"
+    },
+    {
+      "condition": "stall",
+      "injector_log": "host/results/inj_stall_02.csv",
+      "monitor_log": "host/results/mon_stall_02.csv",
+      "trace_frames": 6000,
+      "injector_attempted": 6000,
+      "injector_unattempted": 0,
+      "injector_enqueued": 5594,
+      "injector_dropped": 406,
+      "monitor_examined": 5594,
+      "uncovered_frames": 406,
+      "drop_fraction": 0.06766666666666667,
+      "uncovered_fraction": 0.06766666666666667,
+      "observed_examined_fraction": 0.9323333333333333,
+      "injector_timely_period_ns": 1000000,
+      "injector_timely_period_coverage": 0.9966666666666667,
+      "attack_frames": 150,
+      "attack_true_positives": 100,
+      "attack_missed": 50,
+      "attack_dropped": 50,
+      "attack_unattempted": 0,
+      "attack_missed_examined": 0,
+      "benign_false_positives": 0,
+      "dropped_sequence_range": [
+        4596,
+        5001
+      ],
+      "dropped_attack_sequences": [
+        4800,
+        4801,
+        4802,
+        4803,
+        4804,
+        4805,
+        4806,
+        4807,
+        4808,
+        4809,
+        4810,
+        4811,
+        4812,
+        4813,
+        4814,
+        4815,
+        4816,
+        4817,
+        4818,
+        4819,
+        4820,
+        4821,
+        4822,
+        4823,
+        4824,
+        4825,
+        4826,
+        4827,
+        4828,
+        4829,
+        4830,
+        4831,
+        4832,
+        4833,
+        4834,
+        4835,
+        4836,
+        4837,
+        4838,
+        4839,
+        4840,
+        4841,
+        4842,
+        4843,
+        4844,
+        4845,
+        4846,
+        4847,
+        4848,
+        4849
+      ],
+      "injector_lateness_ns": {
+        "count": 6000,
+        "min": 7168,
+        "median": 665829.0,
+        "p95": 781028,
+        "p99": 876350,
+        "max": 7515226
+      },
+      "service_latency_ns": {
+        "count": 5594,
+        "min": 1735,
+        "median": 1748419957.5,
+        "p95": 4227007603,
+        "p99": 4446783082,
+        "max": 4501724525
+      },
+      "end_to_end_latency_ns": {
+        "count": 5594,
+        "min": 595519,
+        "median": 1749141433.0,
+        "p95": 4227642084,
+        "p99": 4447445739,
+        "max": 4502388031
+      },
+      "deadline_coverage": {
+        "1ms": {
+          "deadline_ns": 1000000,
+          "injector_timely": 0.9966666666666667,
+          "service": 0.19466666666666665,
+          "end_to_end": 0.11833333333333333
+        },
+        "2ms": {
+          "deadline_ns": 2000000,
+          "injector_timely": 0.999,
+          "service": 0.23916666666666667,
+          "end_to_end": 0.23866666666666667
+        },
+        "5ms": {
+          "deadline_ns": 5000000,
+          "injector_timely": 0.9995,
+          "service": 0.23983333333333334,
+          "end_to_end": 0.23966666666666667
+        },
+        "10ms": {
+          "deadline_ns": 10000000,
+          "injector_timely": 1.0,
+          "service": 0.2405,
+          "end_to_end": 0.2405
+        }
+      },
+      "episodes": [
+        {
+          "episode_id": 1,
+          "attack_type": "unexpected_can_id",
+          "start_trace_seq": 1200,
+          "end_trace_seq": 1249,
+          "evidence_frames": 50,
+          "attempted_frames": 50,
+          "unattempted_frames": 0,
+          "enqueued_frames": 50,
+          "dropped_frames": 0,
+          "examined_frames": 50,
+          "frac_cov": 1.0,
+          "any_cov": true,
+          "all_cov": true,
+          "detected": true,
+          "alerted_frames": 50,
+          "deadline_coverage": {
+            "1ms": {
+              "injector_timely": 1.0,
+              "service": 0.0,
+              "end_to_end": 0.0
+            },
+            "2ms": {
+              "injector_timely": 1.0,
+              "service": 0.0,
+              "end_to_end": 0.0
+            },
+            "5ms": {
+              "injector_timely": 1.0,
+              "service": 0.0,
+              "end_to_end": 0.0
+            },
+            "10ms": {
+              "injector_timely": 1.0,
+              "service": 0.0,
+              "end_to_end": 0.0
+            }
+          }
+        },
+        {
+          "episode_id": 2,
+          "attack_type": "unexpected_can_id",
+          "start_trace_seq": 3000,
+          "end_trace_seq": 3049,
+          "evidence_frames": 50,
+          "attempted_frames": 50,
+          "unattempted_frames": 0,
+          "enqueued_frames": 50,
+          "dropped_frames": 0,
+          "examined_frames": 50,
+          "frac_cov": 1.0,
+          "any_cov": true,
+          "all_cov": true,
+          "detected": true,
+          "alerted_frames": 50,
+          "deadline_coverage": {
+            "1ms": {
+              "injector_timely": 1.0,
+              "service": 0.0,
+              "end_to_end": 0.0
+            },
+            "2ms": {
+              "injector_timely": 1.0,
+              "service": 0.0,
+              "end_to_end": 0.0
+            },
+            "5ms": {
+              "injector_timely": 1.0,
+              "service": 0.0,
+              "end_to_end": 0.0
+            },
+            "10ms": {
+              "injector_timely": 1.0,
+              "service": 0.0,
+              "end_to_end": 0.0
+            }
+          }
+        },
+        {
+          "episode_id": 3,
+          "attack_type": "unexpected_can_id",
+          "start_trace_seq": 4800,
+          "end_trace_seq": 4849,
+          "evidence_frames": 50,
+          "attempted_frames": 50,
+          "unattempted_frames": 0,
+          "enqueued_frames": 0,
+          "dropped_frames": 50,
+          "examined_frames": 0,
+          "frac_cov": 0.0,
+          "any_cov": false,
+          "all_cov": false,
+          "detected": false,
+          "alerted_frames": 0,
+          "deadline_coverage": {
+            "1ms": {
+              "injector_timely": 1.0,
+              "service": 0.0,
+              "end_to_end": 0.0
+            },
+            "2ms": {
+              "injector_timely": 1.0,
+              "service": 0.0,
+              "end_to_end": 0.0
+            },
+            "5ms": {
+              "injector_timely": 1.0,
+              "service": 0.0,
+              "end_to_end": 0.0
+            },
+            "10ms": {
+              "injector_timely": 1.0,
+              "service": 0.0,
+              "end_to_end": 0.0
+            }
+          }
+        }
+      ],
+      "accounting_pass": true,
+      "run_id": "stall_02"
+    },
+    {
+      "condition": "stall",
+      "injector_log": "host/results/inj_stall_03.csv",
+      "monitor_log": "host/results/mon_stall_03.csv",
+      "trace_frames": 6000,
+      "injector_attempted": 6000,
+      "injector_unattempted": 0,
+      "injector_enqueued": 5593,
+      "injector_dropped": 407,
+      "monitor_examined": 5593,
+      "uncovered_frames": 407,
+      "drop_fraction": 0.06783333333333333,
+      "uncovered_fraction": 0.06783333333333333,
+      "observed_examined_fraction": 0.9321666666666667,
+      "injector_timely_period_ns": 1000000,
+      "injector_timely_period_coverage": 0.9956666666666667,
+      "attack_frames": 150,
+      "attack_true_positives": 100,
+      "attack_missed": 50,
+      "attack_dropped": 50,
+      "attack_unattempted": 0,
+      "attack_missed_examined": 0,
+      "benign_false_positives": 0,
+      "dropped_sequence_range": [
+        4595,
+        5001
+      ],
+      "dropped_attack_sequences": [
+        4800,
+        4801,
+        4802,
+        4803,
+        4804,
+        4805,
+        4806,
+        4807,
+        4808,
+        4809,
+        4810,
+        4811,
+        4812,
+        4813,
+        4814,
+        4815,
+        4816,
+        4817,
+        4818,
+        4819,
+        4820,
+        4821,
+        4822,
+        4823,
+        4824,
+        4825,
+        4826,
+        4827,
+        4828,
+        4829,
+        4830,
+        4831,
+        4832,
+        4833,
+        4834,
+        4835,
+        4836,
+        4837,
+        4838,
+        4839,
+        4840,
+        4841,
+        4842,
+        4843,
+        4844,
+        4845,
+        4846,
+        4847,
+        4848,
+        4849
+      ],
+      "injector_lateness_ns": {
+        "count": 6000,
+        "min": 127468,
+        "median": 534755.0,
+        "p95": 646925,
+        "p99": 759016,
+        "max": 10125305
+      },
+      "service_latency_ns": {
+        "count": 5593,
+        "min": 559,
+        "median": 1749033755,
+        "p95": 4227061263,
+        "p99": 4447277095,
+        "max": 4502019550
+      },
+      "end_to_end_latency_ns": {
+        "count": 5593,
+        "min": 468637,
+        "median": 1749551488,
+        "p95": 4227658413,
+        "p99": 4447834742,
+        "max": 4502832249
+      },
+      "deadline_coverage": {
+        "1ms": {
+          "deadline_ns": 1000000,
+          "injector_timely": 0.9956666666666667,
+          "service": 0.18883333333333333,
+          "end_to_end": 0.105
+        },
+        "2ms": {
+          "deadline_ns": 2000000,
+          "injector_timely": 0.9963333333333333,
+          "service": 0.23933333333333334,
+          "end_to_end": 0.23916666666666667
+        },
+        "5ms": {
+          "deadline_ns": 5000000,
+          "injector_timely": 0.9983333333333333,
+          "service": 0.23983333333333334,
+          "end_to_end": 0.23966666666666667
+        },
+        "10ms": {
+          "deadline_ns": 10000000,
+          "injector_timely": 0.9998333333333334,
+          "service": 0.24066666666666667,
+          "end_to_end": 0.2405
+        }
+      },
+      "episodes": [
+        {
+          "episode_id": 1,
+          "attack_type": "unexpected_can_id",
+          "start_trace_seq": 1200,
+          "end_trace_seq": 1249,
+          "evidence_frames": 50,
+          "attempted_frames": 50,
+          "unattempted_frames": 0,
+          "enqueued_frames": 50,
+          "dropped_frames": 0,
+          "examined_frames": 50,
+          "frac_cov": 1.0,
+          "any_cov": true,
+          "all_cov": true,
+          "detected": true,
+          "alerted_frames": 50,
+          "deadline_coverage": {
+            "1ms": {
+              "injector_timely": 1.0,
+              "service": 0.0,
+              "end_to_end": 0.0
+            },
+            "2ms": {
+              "injector_timely": 1.0,
+              "service": 0.0,
+              "end_to_end": 0.0
+            },
+            "5ms": {
+              "injector_timely": 1.0,
+              "service": 0.0,
+              "end_to_end": 0.0
+            },
+            "10ms": {
+              "injector_timely": 1.0,
+              "service": 0.0,
+              "end_to_end": 0.0
+            }
+          }
+        },
+        {
+          "episode_id": 2,
+          "attack_type": "unexpected_can_id",
+          "start_trace_seq": 3000,
+          "end_trace_seq": 3049,
+          "evidence_frames": 50,
+          "attempted_frames": 50,
+          "unattempted_frames": 0,
+          "enqueued_frames": 50,
+          "dropped_frames": 0,
+          "examined_frames": 50,
+          "frac_cov": 1.0,
+          "any_cov": true,
+          "all_cov": true,
+          "detected": true,
+          "alerted_frames": 50,
+          "deadline_coverage": {
+            "1ms": {
+              "injector_timely": 1.0,
+              "service": 0.0,
+              "end_to_end": 0.0
+            },
+            "2ms": {
+              "injector_timely": 1.0,
+              "service": 0.0,
+              "end_to_end": 0.0
+            },
+            "5ms": {
+              "injector_timely": 1.0,
+              "service": 0.0,
+              "end_to_end": 0.0
+            },
+            "10ms": {
+              "injector_timely": 1.0,
+              "service": 0.0,
+              "end_to_end": 0.0
+            }
+          }
+        },
+        {
+          "episode_id": 3,
+          "attack_type": "unexpected_can_id",
+          "start_trace_seq": 4800,
+          "end_trace_seq": 4849,
+          "evidence_frames": 50,
+          "attempted_frames": 50,
+          "unattempted_frames": 0,
+          "enqueued_frames": 0,
+          "dropped_frames": 50,
+          "examined_frames": 0,
+          "frac_cov": 0.0,
+          "any_cov": false,
+          "all_cov": false,
+          "detected": false,
+          "alerted_frames": 0,
+          "deadline_coverage": {
+            "1ms": {
+              "injector_timely": 1.0,
+              "service": 0.0,
+              "end_to_end": 0.0
+            },
+            "2ms": {
+              "injector_timely": 1.0,
+              "service": 0.0,
+              "end_to_end": 0.0
+            },
+            "5ms": {
+              "injector_timely": 1.0,
+              "service": 0.0,
+              "end_to_end": 0.0
+            },
+            "10ms": {
+              "injector_timely": 1.0,
+              "service": 0.0,
+              "end_to_end": 0.0
+            }
+          }
+        }
+      ],
+      "accounting_pass": true,
+      "run_id": "stall_03"
+    },
+    {
+      "condition": "stall",
+      "injector_log": "host/results/inj_stall_04.csv",
+      "monitor_log": "host/results/mon_stall_04.csv",
+      "trace_frames": 6000,
+      "injector_attempted": 6000,
+      "injector_unattempted": 0,
+      "injector_enqueued": 5592,
+      "injector_dropped": 408,
+      "monitor_examined": 5592,
+      "uncovered_frames": 408,
+      "drop_fraction": 0.068,
+      "uncovered_fraction": 0.068,
+      "observed_examined_fraction": 0.932,
+      "injector_timely_period_ns": 1000000,
+      "injector_timely_period_coverage": 0.9911666666666666,
+      "attack_frames": 150,
+      "attack_true_positives": 100,
+      "attack_missed": 50,
+      "attack_dropped": 50,
+      "attack_unattempted": 0,
+      "attack_missed_examined": 0,
+      "benign_false_positives": 0,
+      "dropped_sequence_range": [
+        4595,
+        5002
+      ],
+      "dropped_attack_sequences": [
+        4800,
+        4801,
+        4802,
+        4803,
+        4804,
+        4805,
+        4806,
+        4807,
+        4808,
+        4809,
+        4810,
+        4811,
+        4812,
+        4813,
+        4814,
+        4815,
+        4816,
+        4817,
+        4818,
+        4819,
+        4820,
+        4821,
+        4822,
+        4823,
+        4824,
+        4825,
+        4826,
+        4827,
+        4828,
+        4829,
+        4830,
+        4831,
+        4832,
+        4833,
+        4834,
+        4835,
+        4836,
+        4837,
+        4838,
+        4839,
+        4840,
+        4841,
+        4842,
+        4843,
+        4844,
+        4845,
+        4846,
+        4847,
+        4848,
+        4849
+      ],
+      "injector_lateness_ns": {
+        "count": 6000,
+        "min": 3107,
+        "median": 711789.0,
+        "p95": 842520,
+        "p99": 989076,
+        "max": 8405887
+      },
+      "service_latency_ns": {
+        "count": 5592,
+        "min": 634,
+        "median": 1750578049.5,
+        "p95": 4228660411,
+        "p99": 4448402325,
+        "max": 4503342317
+      },
+      "end_to_end_latency_ns": {
+        "count": 5592,
+        "min": 111592,
+        "median": 1751333326.5,
+        "p95": 4229349692,
+        "p99": 4449087796,
+        "max": 4504050527
+      },
+      "deadline_coverage": {
+        "1ms": {
+          "deadline_ns": 1000000,
+          "injector_timely": 0.9911666666666666,
+          "service": 0.197,
+          "end_to_end": 0.1285
+        },
+        "2ms": {
+          "deadline_ns": 2000000,
+          "injector_timely": 0.9966666666666667,
+          "service": 0.239,
+          "end_to_end": 0.237
+        },
+        "5ms": {
+          "deadline_ns": 5000000,
+          "injector_timely": 0.9988333333333334,
+          "service": 0.23966666666666667,
+          "end_to_end": 0.2395
+        },
+        "10ms": {
+          "deadline_ns": 10000000,
+          "injector_timely": 1.0,
+          "service": 0.2405,
+          "end_to_end": 0.24033333333333334
+        }
+      },
+      "episodes": [
+        {
+          "episode_id": 1,
+          "attack_type": "unexpected_can_id",
+          "start_trace_seq": 1200,
+          "end_trace_seq": 1249,
+          "evidence_frames": 50,
+          "attempted_frames": 50,
+          "unattempted_frames": 0,
+          "enqueued_frames": 50,
+          "dropped_frames": 0,
+          "examined_frames": 50,
+          "frac_cov": 1.0,
+          "any_cov": true,
+          "all_cov": true,
+          "detected": true,
+          "alerted_frames": 50,
+          "deadline_coverage": {
+            "1ms": {
+              "injector_timely": 1.0,
+              "service": 0.0,
+              "end_to_end": 0.0
+            },
+            "2ms": {
+              "injector_timely": 1.0,
+              "service": 0.0,
+              "end_to_end": 0.0
+            },
+            "5ms": {
+              "injector_timely": 1.0,
+              "service": 0.0,
+              "end_to_end": 0.0
+            },
+            "10ms": {
+              "injector_timely": 1.0,
+              "service": 0.0,
+              "end_to_end": 0.0
+            }
+          }
+        },
+        {
+          "episode_id": 2,
+          "attack_type": "unexpected_can_id",
+          "start_trace_seq": 3000,
+          "end_trace_seq": 3049,
+          "evidence_frames": 50,
+          "attempted_frames": 50,
+          "unattempted_frames": 0,
+          "enqueued_frames": 50,
+          "dropped_frames": 0,
+          "examined_frames": 50,
+          "frac_cov": 1.0,
+          "any_cov": true,
+          "all_cov": true,
+          "detected": true,
+          "alerted_frames": 50,
+          "deadline_coverage": {
+            "1ms": {
+              "injector_timely": 1.0,
+              "service": 0.0,
+              "end_to_end": 0.0
+            },
+            "2ms": {
+              "injector_timely": 1.0,
+              "service": 0.0,
+              "end_to_end": 0.0
+            },
+            "5ms": {
+              "injector_timely": 1.0,
+              "service": 0.0,
+              "end_to_end": 0.0
+            },
+            "10ms": {
+              "injector_timely": 1.0,
+              "service": 0.0,
+              "end_to_end": 0.0
+            }
+          }
+        },
+        {
+          "episode_id": 3,
+          "attack_type": "unexpected_can_id",
+          "start_trace_seq": 4800,
+          "end_trace_seq": 4849,
+          "evidence_frames": 50,
+          "attempted_frames": 50,
+          "unattempted_frames": 0,
+          "enqueued_frames": 0,
+          "dropped_frames": 50,
+          "examined_frames": 0,
+          "frac_cov": 0.0,
+          "any_cov": false,
+          "all_cov": false,
+          "detected": false,
+          "alerted_frames": 0,
+          "deadline_coverage": {
+            "1ms": {
+              "injector_timely": 1.0,
+              "service": 0.0,
+              "end_to_end": 0.0
+            },
+            "2ms": {
+              "injector_timely": 1.0,
+              "service": 0.0,
+              "end_to_end": 0.0
+            },
+            "5ms": {
+              "injector_timely": 1.0,
+              "service": 0.0,
+              "end_to_end": 0.0
+            },
+            "10ms": {
+              "injector_timely": 1.0,
+              "service": 0.0,
+              "end_to_end": 0.0
+            }
+          }
+        }
+      ],
+      "accounting_pass": true,
+      "run_id": "stall_04"
+    },
+    {
+      "condition": "stall",
+      "injector_log": "host/results/inj_stall_05.csv",
+      "monitor_log": "host/results/mon_stall_05.csv",
+      "trace_frames": 6000,
+      "injector_attempted": 6000,
+      "injector_unattempted": 0,
+      "injector_enqueued": 5593,
+      "injector_dropped": 407,
+      "monitor_examined": 5593,
+      "uncovered_frames": 407,
+      "drop_fraction": 0.06783333333333333,
+      "uncovered_fraction": 0.06783333333333333,
+      "observed_examined_fraction": 0.9321666666666667,
+      "injector_timely_period_ns": 1000000,
+      "injector_timely_period_coverage": 0.996,
+      "attack_frames": 150,
+      "attack_true_positives": 100,
+      "attack_missed": 50,
+      "attack_dropped": 50,
+      "attack_unattempted": 0,
+      "attack_missed_examined": 0,
+      "benign_false_positives": 0,
+      "dropped_sequence_range": [
+        4595,
+        5001
+      ],
+      "dropped_attack_sequences": [
+        4800,
+        4801,
+        4802,
+        4803,
+        4804,
+        4805,
+        4806,
+        4807,
+        4808,
+        4809,
+        4810,
+        4811,
+        4812,
+        4813,
+        4814,
+        4815,
+        4816,
+        4817,
+        4818,
+        4819,
+        4820,
+        4821,
+        4822,
+        4823,
+        4824,
+        4825,
+        4826,
+        4827,
+        4828,
+        4829,
+        4830,
+        4831,
+        4832,
+        4833,
+        4834,
+        4835,
+        4836,
+        4837,
+        4838,
+        4839,
+        4840,
+        4841,
+        4842,
+        4843,
+        4844,
+        4845,
+        4846,
+        4847,
+        4848,
+        4849
+      ],
+      "injector_lateness_ns": {
+        "count": 6000,
+        "min": 1692,
+        "median": 253356.5,
+        "p95": 393718,
+        "p99": 562585,
+        "max": 3851428
+      },
+      "service_latency_ns": {
+        "count": 5593,
+        "min": 1083,
+        "median": 1748818484,
+        "p95": 4227021956,
+        "p99": 4447390678,
+        "max": 4502233384
+      },
+      "end_to_end_latency_ns": {
+        "count": 5593,
+        "min": 41254,
+        "median": 1749188575,
+        "p95": 4227269816,
+        "p99": 4447634639,
+        "max": 4502576532
+      },
+      "deadline_coverage": {
+        "1ms": {
+          "deadline_ns": 1000000,
+          "injector_timely": 0.996,
+          "service": 0.194,
+          "end_to_end": 0.12533333333333332
+        },
+        "2ms": {
+          "deadline_ns": 2000000,
+          "injector_timely": 0.9993333333333333,
+          "service": 0.23883333333333334,
+          "end_to_end": 0.23716666666666666
+        },
+        "5ms": {
+          "deadline_ns": 5000000,
+          "injector_timely": 1.0,
+          "service": 0.23983333333333334,
+          "end_to_end": 0.23966666666666667
+        },
+        "10ms": {
+          "deadline_ns": 10000000,
+          "injector_timely": 1.0,
+          "service": 0.24066666666666667,
+          "end_to_end": 0.2405
+        }
+      },
+      "episodes": [
+        {
+          "episode_id": 1,
+          "attack_type": "unexpected_can_id",
+          "start_trace_seq": 1200,
+          "end_trace_seq": 1249,
+          "evidence_frames": 50,
+          "attempted_frames": 50,
+          "unattempted_frames": 0,
+          "enqueued_frames": 50,
+          "dropped_frames": 0,
+          "examined_frames": 50,
+          "frac_cov": 1.0,
+          "any_cov": true,
+          "all_cov": true,
+          "detected": true,
+          "alerted_frames": 50,
+          "deadline_coverage": {
+            "1ms": {
+              "injector_timely": 1.0,
+              "service": 0.0,
+              "end_to_end": 0.0
+            },
+            "2ms": {
+              "injector_timely": 1.0,
+              "service": 0.0,
+              "end_to_end": 0.0
+            },
+            "5ms": {
+              "injector_timely": 1.0,
+              "service": 0.0,
+              "end_to_end": 0.0
+            },
+            "10ms": {
+              "injector_timely": 1.0,
+              "service": 0.0,
+              "end_to_end": 0.0
+            }
+          }
+        },
+        {
+          "episode_id": 2,
+          "attack_type": "unexpected_can_id",
+          "start_trace_seq": 3000,
+          "end_trace_seq": 3049,
+          "evidence_frames": 50,
+          "attempted_frames": 50,
+          "unattempted_frames": 0,
+          "enqueued_frames": 50,
+          "dropped_frames": 0,
+          "examined_frames": 50,
+          "frac_cov": 1.0,
+          "any_cov": true,
+          "all_cov": true,
+          "detected": true,
+          "alerted_frames": 50,
+          "deadline_coverage": {
+            "1ms": {
+              "injector_timely": 1.0,
+              "service": 0.0,
+              "end_to_end": 0.0
+            },
+            "2ms": {
+              "injector_timely": 1.0,
+              "service": 0.0,
+              "end_to_end": 0.0
+            },
+            "5ms": {
+              "injector_timely": 1.0,
+              "service": 0.0,
+              "end_to_end": 0.0
+            },
+            "10ms": {
+              "injector_timely": 1.0,
+              "service": 0.0,
+              "end_to_end": 0.0
+            }
+          }
+        },
+        {
+          "episode_id": 3,
+          "attack_type": "unexpected_can_id",
+          "start_trace_seq": 4800,
+          "end_trace_seq": 4849,
+          "evidence_frames": 50,
+          "attempted_frames": 50,
+          "unattempted_frames": 0,
+          "enqueued_frames": 0,
+          "dropped_frames": 50,
+          "examined_frames": 0,
+          "frac_cov": 0.0,
+          "any_cov": false,
+          "all_cov": false,
+          "detected": false,
+          "alerted_frames": 0,
+          "deadline_coverage": {
+            "1ms": {
+              "injector_timely": 1.0,
+              "service": 0.0,
+              "end_to_end": 0.0
+            },
+            "2ms": {
+              "injector_timely": 1.0,
+              "service": 0.0,
+              "end_to_end": 0.0
+            },
+            "5ms": {
+              "injector_timely": 1.0,
+              "service": 0.0,
+              "end_to_end": 0.0
+            },
+            "10ms": {
+              "injector_timely": 1.0,
+              "service": 0.0,
+              "end_to_end": 0.0
+            }
+          }
+        }
+      ],
+      "accounting_pass": true,
+      "run_id": "stall_05"
+    }
+  ]
+}

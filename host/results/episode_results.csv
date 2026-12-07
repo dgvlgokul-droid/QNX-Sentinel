@@ -1,0 +1,4 @@
+episode_id,evidence_frames,examined_frames,fraction_examined,any_examined,all_examined,detected,alerted_frames
+1,50,50,1.0,True,True,True,50
+2,50,50,1.0,True,True,True,50
+3,50,50,1.0,True,True,True,50

@@ -1,0 +1,1441 @@
+{
+  "note": "ABI v1 (host/results: base_01..05, stall_01..05) vs ABI v2 (host/results_v2: base_10..14, stall_10..14)",
+  "abi_v1": {
+    "implementation": "Initial polling-based SHM startup (ABI v1, 96B header)",
+    "baseline": {
+      "condition": "baseline",
+      "repetitions": 5,
+      "all_accounting_pass": true,
+      "attempted": {
+        "n": 5,
+        "min": 6000,
+        "median": 6000,
+        "mean": 6000,
+        "stdev": 0.0,
+        "max": 6000
+      },
+      "unattempted": {
+        "n": 5,
+        "min": 0,
+        "median": 0,
+        "mean": 0,
+        "stdev": 0.0,
+        "max": 0
+      },
+      "enqueued": {
+        "n": 5,
+        "min": 6000,
+        "median": 6000,
+        "mean": 6000,
+        "stdev": 0.0,
+        "max": 6000
+      },
+      "dropped": {
+        "n": 5,
+        "min": 0,
+        "median": 0,
+        "mean": 0,
+        "stdev": 0.0,
+        "max": 0
+      },
+      "examined": {
+        "n": 5,
+        "min": 6000,
+        "median": 6000,
+        "mean": 6000,
+        "stdev": 0.0,
+        "max": 6000
+      },
+      "drop_fraction": {
+        "n": 5,
+        "min": 0.0,
+        "median": 0.0,
+        "mean": 0.0,
+        "stdev": 0.0,
+        "max": 0.0
+      },
+      "uncovered_fraction": {
+        "n": 5,
+        "min": 0.0,
+        "median": 0.0,
+        "mean": 0.0,
+        "stdev": 0.0,
+        "max": 0.0
+      },
+      "attack_true_positives": {
+        "n": 5,
+        "min": 150,
+        "median": 150,
+        "mean": 150,
+        "stdev": 0.0,
+        "max": 150
+      },
+      "attack_missed": {
+        "n": 5,
+        "min": 0,
+        "median": 0,
+        "mean": 0,
+        "stdev": 0.0,
+        "max": 0
+      },
+      "benign_false_positives": {
+        "n": 5,
+        "min": 0,
+        "median": 0,
+        "mean": 0,
+        "stdev": 0.0,
+        "max": 0
+      },
+      "injector_lateness_median_ns": {
+        "n": 5,
+        "min": 405811.0,
+        "median": 555361.0,
+        "mean": 549971.5,
+        "stdev": 113461.1496344674,
+        "max": 708726.5
+      },
+      "injector_lateness_p99_ns": {
+        "n": 5,
+        "min": 748030,
+        "median": 810815,
+        "mean": 834347,
+        "stdev": 84277.73966475371,
+        "max": 974796
+      },
+      "service_latency_median_ns": {
+        "n": 5,
+        "min": 151070.5,
+        "median": 508672.5,
+        "mean": 498571.8,
+        "stdev": 288440.83478366927,
+        "max": 796751.5
+      },
+      "service_latency_p99_ns": {
+        "n": 5,
+        "min": 1169638,
+        "median": 1178740,
+        "mean": 1193444.4,
+        "stdev": 40583.414731882775,
+        "max": 1265727
+      },
+      "end_to_end_latency_median_ns": {
+        "n": 5,
+        "min": 759647.5,
+        "median": 1020830.5,
+        "mean": 1095822.4,
+        "stdev": 319775.9155718266,
+        "max": 1497465.5
+      },
+      "end_to_end_latency_p99_ns": {
+        "n": 5,
+        "min": 1685501,
+        "median": 1750358,
+        "mean": 1764202.6,
+        "stdev": 87189.19762390293,
+        "max": 1896871
+      },
+      "deadline_coverage": {
+        "1ms": {
+          "injector_timely": {
+            "n": 5,
+            "min": 0.9916666666666667,
+            "median": 0.998,
+            "mean": 0.9968333333333333,
+            "stdev": 0.0029627314724385108,
+            "max": 0.999
+          },
+          "service": {
+            "n": 5,
+            "min": 0.803,
+            "median": 0.8163333333333334,
+            "mean": 0.8225666666666667,
+            "stdev": 0.017424679177661887,
+            "max": 0.8488333333333333
+          },
+          "end_to_end": {
+            "n": 5,
+            "min": 0.48033333333333333,
+            "median": 0.49933333333333335,
+            "mean": 0.5009666666666667,
+            "stdev": 0.022503826835056796,
+            "max": 0.5363333333333333
+          }
+        },
+        "2ms": {
+          "injector_timely": {
+            "n": 5,
+            "min": 1.0,
+            "median": 1.0,
+            "mean": 1.0,
+            "stdev": 0.0,
+            "max": 1.0
+          },
+          "service": {
+            "n": 5,
+            "min": 0.9993333333333333,
+            "median": 1.0,
+            "mean": 0.9998666666666667,
+            "stdev": 0.00029814239699998876,
+            "max": 1.0
+          },
+          "end_to_end": {
+            "n": 5,
+            "min": 0.9965,
+            "median": 0.9986666666666667,
+            "mean": 0.9981,
+            "stdev": 0.0012671051872498596,
+            "max": 0.9993333333333333
+          }
+        },
+        "5ms": {
+          "injector_timely": {
+            "n": 5,
+            "min": 1.0,
+            "median": 1.0,
+            "mean": 1.0,
+            "stdev": 0.0,
+            "max": 1.0
+          },
+          "service": {
+            "n": 5,
+            "min": 1.0,
+            "median": 1.0,
+            "mean": 1.0,
+            "stdev": 0.0,
+            "max": 1.0
+          },
+          "end_to_end": {
+            "n": 5,
+            "min": 1.0,
+            "median": 1.0,
+            "mean": 1.0,
+            "stdev": 0.0,
+            "max": 1.0
+          }
+        },
+        "10ms": {
+          "injector_timely": {
+            "n": 5,
+            "min": 1.0,
+            "median": 1.0,
+            "mean": 1.0,
+            "stdev": 0.0,
+            "max": 1.0
+          },
+          "service": {
+            "n": 5,
+            "min": 1.0,
+            "median": 1.0,
+            "mean": 1.0,
+            "stdev": 0.0,
+            "max": 1.0
+          },
+          "end_to_end": {
+            "n": 5,
+            "min": 1.0,
+            "median": 1.0,
+            "mean": 1.0,
+            "stdev": 0.0,
+            "max": 1.0
+          }
+        }
+      },
+      "episodes": [
+        {
+          "episode_id": 1,
+          "evidence_frames": 50,
+          "examined_frames": {
+            "n": 5,
+            "min": 50,
+            "median": 50,
+            "mean": 50,
+            "stdev": 0.0,
+            "max": 50
+          },
+          "dropped_frames": {
+            "n": 5,
+            "min": 0,
+            "median": 0,
+            "mean": 0,
+            "stdev": 0.0,
+            "max": 0
+          },
+          "frac_cov": {
+            "n": 5,
+            "min": 1.0,
+            "median": 1.0,
+            "mean": 1.0,
+            "stdev": 0.0,
+            "max": 1.0
+          },
+          "any_cov_runs": 5,
+          "all_cov_runs": 5,
+          "detected_runs": 5,
+          "alerted_frames": {
+            "n": 5,
+            "min": 50,
+            "median": 50,
+            "mean": 50,
+            "stdev": 0.0,
+            "max": 50
+          }
+        },
+        {
+          "episode_id": 2,
+          "evidence_frames": 50,
+          "examined_frames": {
+            "n": 5,
+            "min": 50,
+            "median": 50,
+            "mean": 50,
+            "stdev": 0.0,
+            "max": 50
+          },
+          "dropped_frames": {
+            "n": 5,
+            "min": 0,
+            "median": 0,
+            "mean": 0,
+            "stdev": 0.0,
+            "max": 0
+          },
+          "frac_cov": {
+            "n": 5,
+            "min": 1.0,
+            "median": 1.0,
+            "mean": 1.0,
+            "stdev": 0.0,
+            "max": 1.0
+          },
+          "any_cov_runs": 5,
+          "all_cov_runs": 5,
+          "detected_runs": 5,
+          "alerted_frames": {
+            "n": 5,
+            "min": 50,
+            "median": 50,
+            "mean": 50,
+            "stdev": 0.0,
+            "max": 50
+          }
+        },
+        {
+          "episode_id": 3,
+          "evidence_frames": 50,
+          "examined_frames": {
+            "n": 5,
+            "min": 50,
+            "median": 50,
+            "mean": 50,
+            "stdev": 0.0,
+            "max": 50
+          },
+          "dropped_frames": {
+            "n": 5,
+            "min": 0,
+            "median": 0,
+            "mean": 0,
+            "stdev": 0.0,
+            "max": 0
+          },
+          "frac_cov": {
+            "n": 5,
+            "min": 1.0,
+            "median": 1.0,
+            "mean": 1.0,
+            "stdev": 0.0,
+            "max": 1.0
+          },
+          "any_cov_runs": 5,
+          "all_cov_runs": 5,
+          "detected_runs": 5,
+          "alerted_frames": {
+            "n": 5,
+            "min": 50,
+            "median": 50,
+            "mean": 50,
+            "stdev": 0.0,
+            "max": 50
+          }
+        }
+      ]
+    },
+    "stall": {
+      "condition": "stall",
+      "repetitions": 5,
+      "all_accounting_pass": true,
+      "attempted": {
+        "n": 5,
+        "min": 6000,
+        "median": 6000,
+        "mean": 6000,
+        "stdev": 0.0,
+        "max": 6000
+      },
+      "unattempted": {
+        "n": 5,
+        "min": 0,
+        "median": 0,
+        "mean": 0,
+        "stdev": 0.0,
+        "max": 0
+      },
+      "enqueued": {
+        "n": 5,
+        "min": 5587,
+        "median": 5593,
+        "mean": 5591.8,
+        "stdev": 2.7748873851023217,
+        "max": 5594
+      },
+      "dropped": {
+        "n": 5,
+        "min": 406,
+        "median": 407,
+        "mean": 408.2,
+        "stdev": 2.7748873851023217,
+        "max": 413
+      },
+      "examined": {
+        "n": 5,
+        "min": 5587,
+        "median": 5593,
+        "mean": 5591.8,
+        "stdev": 2.7748873851023217,
+        "max": 5594
+      },
+      "drop_fraction": {
+        "n": 5,
+        "min": 0.06766666666666667,
+        "median": 0.06783333333333333,
+        "mean": 0.06803333333333333,
+        "stdev": 0.00046248123085038627,
+        "max": 0.06883333333333333
+      },
+      "uncovered_fraction": {
+        "n": 5,
+        "min": 0.06766666666666667,
+        "median": 0.06783333333333333,
+        "mean": 0.06803333333333333,
+        "stdev": 0.00046248123085038627,
+        "max": 0.06883333333333333
+      },
+      "attack_true_positives": {
+        "n": 5,
+        "min": 100,
+        "median": 100,
+        "mean": 100,
+        "stdev": 0.0,
+        "max": 100
+      },
+      "attack_missed": {
+        "n": 5,
+        "min": 50,
+        "median": 50,
+        "mean": 50,
+        "stdev": 0.0,
+        "max": 50
+      },
+      "benign_false_positives": {
+        "n": 5,
+        "min": 0,
+        "median": 0,
+        "mean": 0,
+        "stdev": 0.0,
+        "max": 0
+      },
+      "injector_lateness_median_ns": {
+        "n": 5,
+        "min": 253356.5,
+        "median": 665829.0,
+        "mean": 567691.6,
+        "stdev": 187962.18704748835,
+        "max": 711789.0
+      },
+      "injector_lateness_p99_ns": {
+        "n": 5,
+        "min": 562585,
+        "median": 876350,
+        "mean": 830240,
+        "stdev": 174646.15132175115,
+        "max": 989076
+      },
+      "service_latency_median_ns": {
+        "n": 5,
+        "min": 1748419957.5,
+        "median": 1749033755,
+        "mean": 1751176691.6,
+        "stdev": 4467554.935698292,
+        "max": 1759033212
+      },
+      "service_latency_p99_ns": {
+        "n": 5,
+        "min": 4446783082,
+        "median": 4447390678,
+        "mean": 4448756774.8,
+        "stdev": 2951533.948437609,
+        "max": 4453930694
+      },
+      "end_to_end_latency_median_ns": {
+        "n": 5,
+        "min": 1749141433.0,
+        "median": 1749551488,
+        "mean": 1751789944.5,
+        "stdev": 4531093.737676892,
+        "max": 1759734900
+      },
+      "end_to_end_latency_p99_ns": {
+        "n": 5,
+        "min": 4447445739,
+        "median": 4447834742,
+        "mean": 4449328619,
+        "stdev": 3037973.7974864924,
+        "max": 4454640179
+      },
+      "deadline_coverage": {
+        "1ms": {
+          "injector_timely": {
+            "n": 5,
+            "min": 0.9911666666666666,
+            "median": 0.9956666666666667,
+            "mean": 0.9946666666666667,
+            "stdev": 0.0022204854324123914,
+            "max": 0.9966666666666667
+          },
+          "service": {
+            "n": 5,
+            "min": 0.18883333333333333,
+            "median": 0.19466666666666665,
+            "mean": 0.19569999999999999,
+            "stdev": 0.0055156343444994795,
+            "max": 0.204
+          },
+          "end_to_end": {
+            "n": 5,
+            "min": 0.105,
+            "median": 0.12533333333333332,
+            "mean": 0.12203333333333333,
+            "stdev": 0.010917875251164947,
+            "max": 0.133
+          }
+        },
+        "2ms": {
+          "injector_timely": {
+            "n": 5,
+            "min": 0.9963333333333333,
+            "median": 0.999,
+            "mean": 0.9982,
+            "stdev": 0.0015740958604156846,
+            "max": 0.9996666666666667
+          },
+          "service": {
+            "n": 5,
+            "min": 0.23766666666666666,
+            "median": 0.239,
+            "mean": 0.2388,
+            "stdev": 0.0006603870918719669,
+            "max": 0.23933333333333334
+          },
+          "end_to_end": {
+            "n": 5,
+            "min": 0.2365,
+            "median": 0.23716666666666666,
+            "mean": 0.2377,
+            "stdev": 0.0011510864433221387,
+            "max": 0.23916666666666667
+          }
+        },
+        "5ms": {
+          "injector_timely": {
+            "n": 5,
+            "min": 0.9983333333333333,
+            "median": 0.9995,
+            "mean": 0.9993333333333333,
+            "stdev": 0.0007359800721940005,
+            "max": 1.0
+          },
+          "service": {
+            "n": 5,
+            "min": 0.23866666666666667,
+            "median": 0.23983333333333334,
+            "mean": 0.23956666666666668,
+            "stdev": 0.0005082650227325676,
+            "max": 0.23983333333333334
+          },
+          "end_to_end": {
+            "n": 5,
+            "min": 0.2385,
+            "median": 0.23966666666666667,
+            "mean": 0.2394,
+            "stdev": 0.0005082650227325676,
+            "max": 0.23966666666666667
+          }
+        },
+        "10ms": {
+          "injector_timely": {
+            "n": 5,
+            "min": 0.9998333333333334,
+            "median": 1.0,
+            "mean": 0.9999666666666667,
+            "stdev": 7.453559924998478e-05,
+            "max": 1.0
+          },
+          "service": {
+            "n": 5,
+            "min": 0.2395,
+            "median": 0.2405,
+            "mean": 0.24036666666666667,
+            "stdev": 0.0004915960401250908,
+            "max": 0.24066666666666667
+          },
+          "end_to_end": {
+            "n": 5,
+            "min": 0.23933333333333334,
+            "median": 0.2405,
+            "mean": 0.24023333333333333,
+            "stdev": 0.0005082650227325568,
+            "max": 0.2405
+          }
+        }
+      },
+      "episodes": [
+        {
+          "episode_id": 1,
+          "evidence_frames": 50,
+          "examined_frames": {
+            "n": 5,
+            "min": 50,
+            "median": 50,
+            "mean": 50,
+            "stdev": 0.0,
+            "max": 50
+          },
+          "dropped_frames": {
+            "n": 5,
+            "min": 0,
+            "median": 0,
+            "mean": 0,
+            "stdev": 0.0,
+            "max": 0
+          },
+          "frac_cov": {
+            "n": 5,
+            "min": 1.0,
+            "median": 1.0,
+            "mean": 1.0,
+            "stdev": 0.0,
+            "max": 1.0
+          },
+          "any_cov_runs": 5,
+          "all_cov_runs": 5,
+          "detected_runs": 5,
+          "alerted_frames": {
+            "n": 5,
+            "min": 50,
+            "median": 50,
+            "mean": 50,
+            "stdev": 0.0,
+            "max": 50
+          }
+        },
+        {
+          "episode_id": 2,
+          "evidence_frames": 50,
+          "examined_frames": {
+            "n": 5,
+            "min": 50,
+            "median": 50,
+            "mean": 50,
+            "stdev": 0.0,
+            "max": 50
+          },
+          "dropped_frames": {
+            "n": 5,
+            "min": 0,
+            "median": 0,
+            "mean": 0,
+            "stdev": 0.0,
+            "max": 0
+          },
+          "frac_cov": {
+            "n": 5,
+            "min": 1.0,
+            "median": 1.0,
+            "mean": 1.0,
+            "stdev": 0.0,
+            "max": 1.0
+          },
+          "any_cov_runs": 5,
+          "all_cov_runs": 5,
+          "detected_runs": 5,
+          "alerted_frames": {
+            "n": 5,
+            "min": 50,
+            "median": 50,
+            "mean": 50,
+            "stdev": 0.0,
+            "max": 50
+          }
+        },
+        {
+          "episode_id": 3,
+          "evidence_frames": 50,
+          "examined_frames": {
+            "n": 5,
+            "min": 0,
+            "median": 0,
+            "mean": 0,
+            "stdev": 0.0,
+            "max": 0
+          },
+          "dropped_frames": {
+            "n": 5,
+            "min": 50,
+            "median": 50,
+            "mean": 50,
+            "stdev": 0.0,
+            "max": 50
+          },
+          "frac_cov": {
+            "n": 5,
+            "min": 0.0,
+            "median": 0.0,
+            "mean": 0.0,
+            "stdev": 0.0,
+            "max": 0.0
+          },
+          "any_cov_runs": 0,
+          "all_cov_runs": 0,
+          "detected_runs": 0,
+          "alerted_frames": {
+            "n": 5,
+            "min": 0,
+            "median": 0,
+            "mean": 0,
+            "stdev": 0.0,
+            "max": 0
+          }
+        }
+      ]
+    }
+  },
+  "abi_v2": {
+    "implementation": "POSIX named semaphore handshake + watchdog + recover (ABI v2, 104B header)",
+    "baseline": {
+      "condition": "baseline",
+      "repetitions": 5,
+      "all_accounting_pass": true,
+      "attempted": {
+        "n": 5,
+        "min": 6000,
+        "median": 6000,
+        "mean": 6000,
+        "stdev": 0.0,
+        "max": 6000
+      },
+      "unattempted": {
+        "n": 5,
+        "min": 0,
+        "median": 0,
+        "mean": 0,
+        "stdev": 0.0,
+        "max": 0
+      },
+      "enqueued": {
+        "n": 5,
+        "min": 6000,
+        "median": 6000,
+        "mean": 6000,
+        "stdev": 0.0,
+        "max": 6000
+      },
+      "dropped": {
+        "n": 5,
+        "min": 0,
+        "median": 0,
+        "mean": 0,
+        "stdev": 0.0,
+        "max": 0
+      },
+      "examined": {
+        "n": 5,
+        "min": 6000,
+        "median": 6000,
+        "mean": 6000,
+        "stdev": 0.0,
+        "max": 6000
+      },
+      "drop_fraction": {
+        "n": 5,
+        "min": 0.0,
+        "median": 0.0,
+        "mean": 0.0,
+        "stdev": 0.0,
+        "max": 0.0
+      },
+      "uncovered_fraction": {
+        "n": 5,
+        "min": 0.0,
+        "median": 0.0,
+        "mean": 0.0,
+        "stdev": 0.0,
+        "max": 0.0
+      },
+      "attack_true_positives": {
+        "n": 5,
+        "min": 150,
+        "median": 150,
+        "mean": 150,
+        "stdev": 0.0,
+        "max": 150
+      },
+      "attack_missed": {
+        "n": 5,
+        "min": 0,
+        "median": 0,
+        "mean": 0,
+        "stdev": 0.0,
+        "max": 0
+      },
+      "benign_false_positives": {
+        "n": 5,
+        "min": 0,
+        "median": 0,
+        "mean": 0,
+        "stdev": 0.0,
+        "max": 0
+      },
+      "injector_lateness_median_ns": {
+        "n": 5,
+        "min": 312592.5,
+        "median": 664983.0,
+        "mean": 619969.7,
+        "stdev": 190167.90796050473,
+        "max": 785129.5
+      },
+      "injector_lateness_p99_ns": {
+        "n": 5,
+        "min": 824603,
+        "median": 1178170,
+        "mean": 1090762.8,
+        "stdev": 155871.5063913222,
+        "max": 1193162
+      },
+      "service_latency_median_ns": {
+        "n": 5,
+        "min": 25713.5,
+        "median": 45839.5,
+        "mean": 191200.4,
+        "stdev": 290282.2392806697,
+        "max": 701451.5
+      },
+      "service_latency_p99_ns": {
+        "n": 5,
+        "min": 1245570,
+        "median": 1340365,
+        "mean": 1356406.6,
+        "stdev": 107550.92042051523,
+        "max": 1486664
+      },
+      "end_to_end_latency_median_ns": {
+        "n": 5,
+        "min": 780417.5,
+        "median": 818873.0,
+        "mean": 895189.5,
+        "stdev": 204427.93019943484,
+        "max": 1258712.0
+      },
+      "end_to_end_latency_p99_ns": {
+        "n": 5,
+        "min": 1867502,
+        "median": 2069270,
+        "mean": 2016356.2,
+        "stdev": 122394.63582485958,
+        "max": 2160487
+      },
+      "deadline_coverage": {
+        "1ms": {
+          "injector_timely": {
+            "n": 5,
+            "min": 0.9598333333333333,
+            "median": 0.9738333333333333,
+            "mean": 0.9751,
+            "stdev": 0.01597506737944409,
+            "max": 0.9966666666666667
+          },
+          "service": {
+            "n": 5,
+            "min": 0.8236666666666667,
+            "median": 0.8578333333333333,
+            "mean": 0.8664333333333334,
+            "stdev": 0.031231349990389824,
+            "max": 0.9003333333333333
+          },
+          "end_to_end": {
+            "n": 5,
+            "min": 0.4836666666666667,
+            "median": 0.5743333333333334,
+            "mean": 0.5966,
+            "stdev": 0.09298316753286288,
+            "max": 0.7061666666666667
+          }
+        },
+        "2ms": {
+          "injector_timely": {
+            "n": 5,
+            "min": 0.9993333333333333,
+            "median": 0.9998333333333334,
+            "mean": 0.9998,
+            "stdev": 0.0002738612787526002,
+            "max": 1.0
+          },
+          "service": {
+            "n": 5,
+            "min": 0.9983333333333333,
+            "median": 0.9995,
+            "mean": 0.9992666666666666,
+            "stdev": 0.0006078194176270461,
+            "max": 0.9998333333333334
+          },
+          "end_to_end": {
+            "n": 5,
+            "min": 0.9833333333333333,
+            "median": 0.9845,
+            "mean": 0.9877666666666667,
+            "stdev": 0.005101198116346994,
+            "max": 0.9933333333333333
+          }
+        },
+        "5ms": {
+          "injector_timely": {
+            "n": 5,
+            "min": 0.9998333333333334,
+            "median": 1.0,
+            "mean": 0.9999666666666667,
+            "stdev": 7.453559924998478e-05,
+            "max": 1.0
+          },
+          "service": {
+            "n": 5,
+            "min": 1.0,
+            "median": 1.0,
+            "mean": 1.0,
+            "stdev": 0.0,
+            "max": 1.0
+          },
+          "end_to_end": {
+            "n": 5,
+            "min": 0.9996666666666667,
+            "median": 1.0,
+            "mean": 0.9999333333333333,
+            "stdev": 0.00014907119849996955,
+            "max": 1.0
+          }
+        },
+        "10ms": {
+          "injector_timely": {
+            "n": 5,
+            "min": 1.0,
+            "median": 1.0,
+            "mean": 1.0,
+            "stdev": 0.0,
+            "max": 1.0
+          },
+          "service": {
+            "n": 5,
+            "min": 1.0,
+            "median": 1.0,
+            "mean": 1.0,
+            "stdev": 0.0,
+            "max": 1.0
+          },
+          "end_to_end": {
+            "n": 5,
+            "min": 1.0,
+            "median": 1.0,
+            "mean": 1.0,
+            "stdev": 0.0,
+            "max": 1.0
+          }
+        }
+      },
+      "episodes": [
+        {
+          "episode_id": 1,
+          "evidence_frames": 50,
+          "examined_frames": {
+            "n": 5,
+            "min": 50,
+            "median": 50,
+            "mean": 50,
+            "stdev": 0.0,
+            "max": 50
+          },
+          "dropped_frames": {
+            "n": 5,
+            "min": 0,
+            "median": 0,
+            "mean": 0,
+            "stdev": 0.0,
+            "max": 0
+          },
+          "frac_cov": {
+            "n": 5,
+            "min": 1.0,
+            "median": 1.0,
+            "mean": 1.0,
+            "stdev": 0.0,
+            "max": 1.0
+          },
+          "any_cov_runs": 5,
+          "all_cov_runs": 5,
+          "detected_runs": 5,
+          "alerted_frames": {
+            "n": 5,
+            "min": 50,
+            "median": 50,
+            "mean": 50,
+            "stdev": 0.0,
+            "max": 50
+          }
+        },
+        {
+          "episode_id": 2,
+          "evidence_frames": 50,
+          "examined_frames": {
+            "n": 5,
+            "min": 50,
+            "median": 50,
+            "mean": 50,
+            "stdev": 0.0,
+            "max": 50
+          },
+          "dropped_frames": {
+            "n": 5,
+            "min": 0,
+            "median": 0,
+            "mean": 0,
+            "stdev": 0.0,
+            "max": 0
+          },
+          "frac_cov": {
+            "n": 5,
+            "min": 1.0,
+            "median": 1.0,
+            "mean": 1.0,
+            "stdev": 0.0,
+            "max": 1.0
+          },
+          "any_cov_runs": 5,
+          "all_cov_runs": 5,
+          "detected_runs": 5,
+          "alerted_frames": {
+            "n": 5,
+            "min": 50,
+            "median": 50,
+            "mean": 50,
+            "stdev": 0.0,
+            "max": 50
+          }
+        },
+        {
+          "episode_id": 3,
+          "evidence_frames": 50,
+          "examined_frames": {
+            "n": 5,
+            "min": 50,
+            "median": 50,
+            "mean": 50,
+            "stdev": 0.0,
+            "max": 50
+          },
+          "dropped_frames": {
+            "n": 5,
+            "min": 0,
+            "median": 0,
+            "mean": 0,
+            "stdev": 0.0,
+            "max": 0
+          },
+          "frac_cov": {
+            "n": 5,
+            "min": 1.0,
+            "median": 1.0,
+            "mean": 1.0,
+            "stdev": 0.0,
+            "max": 1.0
+          },
+          "any_cov_runs": 5,
+          "all_cov_runs": 5,
+          "detected_runs": 5,
+          "alerted_frames": {
+            "n": 5,
+            "min": 50,
+            "median": 50,
+            "mean": 50,
+            "stdev": 0.0,
+            "max": 50
+          }
+        }
+      ]
+    },
+    "stall": {
+      "condition": "stall",
+      "repetitions": 5,
+      "all_accounting_pass": true,
+      "attempted": {
+        "n": 5,
+        "min": 6000,
+        "median": 6000,
+        "mean": 6000,
+        "stdev": 0.0,
+        "max": 6000
+      },
+      "unattempted": {
+        "n": 5,
+        "min": 0,
+        "median": 0,
+        "mean": 0,
+        "stdev": 0.0,
+        "max": 0
+      },
+      "enqueued": {
+        "n": 5,
+        "min": 5586,
+        "median": 5593,
+        "mean": 5591.6,
+        "stdev": 3.2093613071762426,
+        "max": 5594
+      },
+      "dropped": {
+        "n": 5,
+        "min": 406,
+        "median": 407,
+        "mean": 408.4,
+        "stdev": 3.2093613071762426,
+        "max": 414
+      },
+      "examined": {
+        "n": 5,
+        "min": 5586,
+        "median": 5593,
+        "mean": 5591.6,
+        "stdev": 3.2093613071762426,
+        "max": 5594
+      },
+      "drop_fraction": {
+        "n": 5,
+        "min": 0.06766666666666667,
+        "median": 0.06783333333333333,
+        "mean": 0.06806666666666666,
+        "stdev": 0.0005348935511960438,
+        "max": 0.069
+      },
+      "uncovered_fraction": {
+        "n": 5,
+        "min": 0.06766666666666667,
+        "median": 0.06783333333333333,
+        "mean": 0.06806666666666666,
+        "stdev": 0.0005348935511960438,
+        "max": 0.069
+      },
+      "attack_true_positives": {
+        "n": 5,
+        "min": 100,
+        "median": 100,
+        "mean": 100,
+        "stdev": 0.0,
+        "max": 100
+      },
+      "attack_missed": {
+        "n": 5,
+        "min": 50,
+        "median": 50,
+        "mean": 50,
+        "stdev": 0.0,
+        "max": 50
+      },
+      "benign_false_positives": {
+        "n": 5,
+        "min": 0,
+        "median": 0,
+        "mean": 0,
+        "stdev": 0.0,
+        "max": 0
+      },
+      "injector_lateness_median_ns": {
+        "n": 5,
+        "min": 136972.0,
+        "median": 504828.5,
+        "mean": 449288.3,
+        "stdev": 285474.52552079846,
+        "max": 771769.0
+      },
+      "injector_lateness_p99_ns": {
+        "n": 5,
+        "min": 566470,
+        "median": 1030617,
+        "mean": 918925.2,
+        "stdev": 266315.3655700324,
+        "max": 1179622
+      },
+      "service_latency_median_ns": {
+        "n": 5,
+        "min": 1747469667.5,
+        "median": 1749479044.0,
+        "mean": 1751062075.0,
+        "stdev": 4838012.719095866,
+        "max": 1759548771.5
+      },
+      "service_latency_p99_ns": {
+        "n": 5,
+        "min": 4446263933,
+        "median": 4447670499,
+        "mean": 4448732773.2,
+        "stdev": 3279172.5174118546,
+        "max": 4454486961
+      },
+      "end_to_end_latency_median_ns": {
+        "n": 5,
+        "min": 1747974472.0,
+        "median": 1750132537.0,
+        "mean": 1751550088.4,
+        "stdev": 4661555.400149107,
+        "max": 1759732808.0
+      },
+      "end_to_end_latency_p99_ns": {
+        "n": 5,
+        "min": 4446746520,
+        "median": 4448071260,
+        "mean": 4449166490.4,
+        "stdev": 3128852.2549398686,
+        "max": 4454654679
+      },
+      "deadline_coverage": {
+        "1ms": {
+          "injector_timely": {
+            "n": 5,
+            "min": 0.9725,
+            "median": 0.9881666666666666,
+            "mean": 0.9860666666666666,
+            "stdev": 0.009672124895802372,
+            "max": 0.995
+          },
+          "service": {
+            "n": 5,
+            "min": 0.19833333333333333,
+            "median": 0.20233333333333334,
+            "mean": 0.20396666666666666,
+            "stdev": 0.007089115287224178,
+            "max": 0.2155
+          },
+          "end_to_end": {
+            "n": 5,
+            "min": 0.11716666666666667,
+            "median": 0.12483333333333334,
+            "mean": 0.12933333333333333,
+            "stdev": 0.01664915746950711,
+            "max": 0.158
+          }
+        },
+        "2ms": {
+          "injector_timely": {
+            "n": 5,
+            "min": 0.998,
+            "median": 0.9996666666666667,
+            "mean": 0.9993333333333333,
+            "stdev": 0.0007817359599705802,
+            "max": 1.0
+          },
+          "service": {
+            "n": 5,
+            "min": 0.238,
+            "median": 0.23883333333333334,
+            "mean": 0.23883333333333334,
+            "stdev": 0.0005137011669140878,
+            "max": 0.23933333333333334
+          },
+          "end_to_end": {
+            "n": 5,
+            "min": 0.23516666666666666,
+            "median": 0.23716666666666666,
+            "mean": 0.2367,
+            "stdev": 0.0010233387622005858,
+            "max": 0.23766666666666666
+          }
+        },
+        "5ms": {
+          "injector_timely": {
+            "n": 5,
+            "min": 0.9995,
+            "median": 1.0,
+            "mean": 0.9999,
+            "stdev": 0.00022360679774995434,
+            "max": 1.0
+          },
+          "service": {
+            "n": 5,
+            "min": 0.23866666666666667,
+            "median": 0.23983333333333334,
+            "mean": 0.23956666666666668,
+            "stdev": 0.0005348935511960417,
+            "max": 0.24
+          },
+          "end_to_end": {
+            "n": 5,
+            "min": 0.2385,
+            "median": 0.23966666666666667,
+            "mean": 0.23943333333333333,
+            "stdev": 0.0005348935511960464,
+            "max": 0.23983333333333334
+          }
+        },
+        "10ms": {
+          "injector_timely": {
+            "n": 5,
+            "min": 1.0,
+            "median": 1.0,
+            "mean": 1.0,
+            "stdev": 0.0,
+            "max": 1.0
+          },
+          "service": {
+            "n": 5,
+            "min": 0.2395,
+            "median": 0.2405,
+            "mean": 0.24036666666666667,
+            "stdev": 0.0005190803834132535,
+            "max": 0.24083333333333334
+          },
+          "end_to_end": {
+            "n": 5,
+            "min": 0.23933333333333334,
+            "median": 0.2405,
+            "mean": 0.24026666666666666,
+            "stdev": 0.0005348935511960351,
+            "max": 0.24066666666666667
+          }
+        }
+      },
+      "episodes": [
+        {
+          "episode_id": 1,
+          "evidence_frames": 50,
+          "examined_frames": {
+            "n": 5,
+            "min": 50,
+            "median": 50,
+            "mean": 50,
+            "stdev": 0.0,
+            "max": 50
+          },
+          "dropped_frames": {
+            "n": 5,
+            "min": 0,
+            "median": 0,
+            "mean": 0,
+            "stdev": 0.0,
+            "max": 0
+          },
+          "frac_cov": {
+            "n": 5,
+            "min": 1.0,
+            "median": 1.0,
+            "mean": 1.0,
+            "stdev": 0.0,
+            "max": 1.0
+          },
+          "any_cov_runs": 5,
+          "all_cov_runs": 5,
+          "detected_runs": 5,
+          "alerted_frames": {
+            "n": 5,
+            "min": 50,
+            "median": 50,
+            "mean": 50,
+            "stdev": 0.0,
+            "max": 50
+          }
+        },
+        {
+          "episode_id": 2,
+          "evidence_frames": 50,
+          "examined_frames": {
+            "n": 5,
+            "min": 50,
+            "median": 50,
+            "mean": 50,
+            "stdev": 0.0,
+            "max": 50
+          },
+          "dropped_frames": {
+            "n": 5,
+            "min": 0,
+            "median": 0,
+            "mean": 0,
+            "stdev": 0.0,
+            "max": 0
+          },
+          "frac_cov": {
+            "n": 5,
+            "min": 1.0,
+            "median": 1.0,
+            "mean": 1.0,
+            "stdev": 0.0,
+            "max": 1.0
+          },
+          "any_cov_runs": 5,
+          "all_cov_runs": 5,
+          "detected_runs": 5,
+          "alerted_frames": {
+            "n": 5,
+            "min": 50,
+            "median": 50,
+            "mean": 50,
+            "stdev": 0.0,
+            "max": 50
+          }
+        },
+        {
+          "episode_id": 3,
+          "evidence_frames": 50,
+          "examined_frames": {
+            "n": 5,
+            "min": 0,
+            "median": 0,
+            "mean": 0,
+            "stdev": 0.0,
+            "max": 0
+          },
+          "dropped_frames": {
+            "n": 5,
+            "min": 50,
+            "median": 50,
+            "mean": 50,
+            "stdev": 0.0,
+            "max": 50
+          },
+          "frac_cov": {
+            "n": 5,
+            "min": 0.0,
+            "median": 0.0,
+            "mean": 0.0,
+            "stdev": 0.0,
+            "max": 0.0
+          },
+          "any_cov_runs": 0,
+          "all_cov_runs": 0,
+          "detected_runs": 0,
+          "alerted_frames": {
+            "n": 5,
+            "min": 0,
+            "median": 0,
+            "mean": 0,
+            "stdev": 0.0,
+            "max": 0
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,11 @@
+run_id,condition,injector_cmd,monitor_cmd,inj_rc,mon_rc
+base_10,baseline,"/data/sentinel_node injector /data/trace.bin /data/inj_base_10.csv","/data/sentinel_node monitor /data/mon_base_10.csv",0,0
+base_11,baseline,"/data/sentinel_node injector /data/trace.bin /data/inj_base_11.csv","/data/sentinel_node monitor /data/mon_base_11.csv",0,0
+base_12,baseline,"/data/sentinel_node injector /data/trace.bin /data/inj_base_12.csv","/data/sentinel_node monitor /data/mon_base_12.csv",0,0
+base_13,baseline,"/data/sentinel_node injector /data/trace.bin /data/inj_base_13.csv","/data/sentinel_node monitor /data/mon_base_13.csv",0,0
+base_14,baseline,"/data/sentinel_node injector /data/trace.bin /data/inj_base_14.csv","/data/sentinel_node monitor /data/mon_base_14.csv",0,0
+stall_10,stall,"/data/sentinel_node injector /data/trace.bin /data/inj_stall_10.csv","/data/sentinel_node monitor /data/mon_stall_10.csv 500000000 4500000000",0,0
+stall_11,stall,"/data/sentinel_node injector /data/trace.bin /data/inj_stall_11.csv","/data/sentinel_node monitor /data/mon_stall_11.csv 500000000 4500000000",0,0
+stall_12,stall,"/data/sentinel_node injector /data/trace.bin /data/inj_stall_12.csv","/data/sentinel_node monitor /data/mon_stall_12.csv 500000000 4500000000",0,0
+stall_13,stall,"/data/sentinel_node injector /data/trace.bin /data/inj_stall_13.csv","/data/sentinel_node monitor /data/mon_stall_13.csv 500000000 4500000000",0,0
+stall_14,stall,"/data/sentinel_node injector /data/trace.bin /data/inj_stall_14.csv","/data/sentinel_node monitor /data/mon_stall_14.csv 500000000 4500000000",0,0

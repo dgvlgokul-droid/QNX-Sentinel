@@ -1,0 +1,29 @@
+/build/
+*.o
+*.d
+*.core
+__pycache__/
+
+# Ignore large generated trace binary/per-frame ground truth; keep manifest and episodes
+/host/traces/*
+!/host/traces/.gitkeep
+!/host/traces/manifest.json
+!/host/traces/episodes.csv
+
+# Ignore raw per-run logs/CSVs; keep curated summaries and provenance
+/host/results/*
+!/host/results/.gitkeep
+!/host/results/campaign_summary.json
+!/host/results/campaign_runs.csv
+!/host/results/campaign_episodes.csv
+!/host/results/comparison.json
+!/host/results/legacy_abi_v1_run_summary.json
+!/host/results/episode_results.csv
+
+/host/results_v2/*
+!/host/results_v2/campaign_summary.json
+!/host/results_v2/campaign_runs.csv
+!/host/results_v2/campaign_episodes.csv
+!/host/results_v2/comparison_v1_vs_v2.json
+!/host/results_v2/provenance.json
+!/host/results_v2/run_exit_codes.csv
