@@ -2,10 +2,14 @@
 
 ## 1. Research Question & Scope
 
-**Research question:** How much scheduled CAN traffic and attack traffic does a monitor actually examine within a specified deadline when the monitor experiences stalls, buffer pressure, alert storms, and logging load?
+**Research question:** How much scheduled CAN traffic and attack traffic does a monitor examine within a specified deadline during baseline operation versus a controlled monitor stall and resulting ring-buffer pressure? Dedicated **alert storms** and **runtime logging-load** experiments remain **future work**.
 
 **Experimental scope and limitations:**
-All experiments are compiled with the **QNX SDP 8.0.6** toolchain (`qcc`) and execute as a **software-in-the-loop (SIL) simulation** on a **QNX 8.0.0 x86-64 guest inside QEMU (`--enable-kvm`, 2 vCPUs, 1 GB RAM)** on Ubuntu 24.04 (WSL2). Traffic is replayed from a synthetic binary trace (`SNTTRC1`) over POSIX shared memory rather than physical CAN hardware. No physical CAN bus arbitration losses, hardware interrupt jitter, or real-vehicle timings are claimed.
+All experiments are compiled with the **QNX SDP 8.0.6** toolchain (`qcc`) and execute as a **software-in-the-loop (SIL) simulation** on a **QNX 8.0.0 x86-64 guest inside QEMU (`--enable-kvm`, `--cpu host`, 2 vCPUs, 1 GB RAM)** on Ubuntu 24.04 (WSL2).
+- Traffic is replayed from a synthetic binary trace (`SNTTRC1`) over POSIX shared memory rather than physical CAN hardware. No physical CAN bus arbitration losses, hardware interrupt jitter, or real-vehicle timings are claimed.
+- **Virtualization & measured timing variability:** Because the QNX guest runs inside QEMU/KVM on Ubuntu 24.04 under WSL2, measured `1–2 ms` latencies and deadline compliance exhibit run-to-run variation (for instance, ABI v2 baseline `1 ms` service coverage ranged from `82.37%` to `90.03%`, and single-run `base_88` measured `80.03%`; `pidin info` also reported `3109 MHz` during the Dec 7 campaign and `3377 MHz` after the Dec 8 host restart). Possible contributors include host OS/hypervisor scheduling and timer-wakeup jitter in the WSL2/QEMU environment, though no single cause was isolated experimentally. This project does **not** claim bare-metal hard real-time performance.
+- **Evaluated factors vs future work:** The current experimental campaigns evaluate **baseline operation** and a **controlled 4.5-second monitor stall**. High-rate **alert storms** and **runtime logging-load variations** (such as synchronous per-frame disk/console I/O rather than the current in-memory buffering written at `monitor_end`) remain **future work**.
+- **Evidence hierarchy:** The five-run ABI v2 campaign (`base_10..14`, `stall_10..14` in `host/results_v2/`) is the primary research evidence. Single-run outputs such as `base_88`/`stall_88` (`build/demo_run/`) and the initial single-run ABI v1 files (`host/results/comparison.json`, `host/results/episode_results.csv`, `host/results/legacy_abi_v1_run_summary.json`) are demonstration or legacy artifacts and do not replace the five-run campaign.
 
 ---
 
@@ -20,8 +24,9 @@ All experiments are compiled with the **QNX SDP 8.0.6** toolchain (`qcc`) and ex
   - Episode 3: `trace_seq` `4800..4849` (`4.800 s – 4.849 s`)
 
 ### 2.2 Experimental Conditions
-1. **Baseline (`base_10..14`, `n=5`, ABI v2):** Monitor polls the 4,096-slot SPSC ring without artificial overload.
+1. **Baseline (`base_10..14`, `n=5`, ABI v2):** Monitor polls the 4,096-slot SPSC ring without artificial overload (in-memory log rows are written to disk after the trace completes).
 2. **Controlled Stall (`stall_10..14`, `n=5`, ABI v2):** Monitor injects a `4.5 s` (`4,500,000,000 ns`) `nanosleep` stall starting at `0.5 s` (`500,000,000 ns`) after `run_start_mono_ns`. Because the ring holds `4,096` frames and frames arrive every `1 ms`, the ring saturates after ~4.1 s of the stall (`0.5 s + 4.1 s = 4.6 s`), dropping incoming frames until the monitor resumes draining at `~5.0 s`.
+3. **Scope note on future overload factors:** Alert storms (continuous or high-rate attack bursts) and runtime disk/logging contention are not isolated in these two conditions and remain future work.
 
 ### 2.3 Coverage & Accounting Definitions
 - **Accounting identities:** `attempted == enqueued + dropped`, `enqueued == examined`, `attempted + unattempted == N`.
@@ -30,7 +35,7 @@ All experiments are compiled with the **QNX SDP 8.0.6** toolchain (`qcc`) and ex
 - **Service coverage at `D`:** fraction of `N` examined with `0 <= t_examine_ns - t_offer_ns <= D`.
 - **End-to-end coverage at `D`:** fraction of `N` examined with `0 <= t_examine_ns - scheduled_ns <= D`.
 - **Latency distributions** (`injector_lateness_ns`, `service_latency_ns`, `end_to_end_latency_ns`) are kept separate and conditioned on observed frames.
-- **Episode metrics:** `frac_cov` (`examined / 50`), `any_cov`, `all_cov`, and `detected` (`alerted_frames > 0`).
+- **Eventual episode coverage vs deadline coverage:** Episode `frac_cov` (`examined / 50`), `any_cov`, `all_cov`, and `detected` measure *eventual* examination and alerting before the run ends—regardless of how long a frame waited in the ring buffer. By contrast, episode *deadline coverage* checks whether those episode frames were examined within a strict time budget (`D = 1, 2, 5, 10 ms`) after offer (`service`) or scheduled arrival (`end_to_end`). A frame buffered across a multi-second stall and examined post-stall contributes to eventual `frac_cov` and `detected`, yet scores `0.00%` for `1–10 ms` deadline coverage.
 
 ---
 
@@ -53,7 +58,7 @@ Full machine-readable provenance is recorded in [../host/results_v2/provenance.j
 
 ## 4. ABI v2 Experimental Results (`base_10..14` & `stall_10..14`)
 
-All 10 runs exited with `inj_rc = 0` and `mon_rc = 0`, and passed every accounting and timestamp invariant (`accounting_all_pass = True`).
+The five-run ABI v2 campaign (`host/results_v2/`) constitutes the main research evidence (distinct from single-run `base_88`/`stall_88` demonstration outputs in `build/demo_run/`). All 10 runs exited with `inj_rc = 0` and `mon_rc = 0`, and passed every accounting and timestamp invariant (`accounting_all_pass = True`).
 
 ### 4.1 Per-Run Summary (ABI v2)
 
@@ -89,7 +94,19 @@ Source data: [../host/results_v2/comparison_v1_vs_v2.json](../host/results_v2/co
 | Episode 1 & 2 `detected` | 5/5 & 5/5 | 5/5 & 5/5 | 5/5 & 5/5 | 5/5 & 5/5 |
 | Episode 3 `frac_cov` / `detected` | 100.00% / 5/5 | 100.00% / 5/5 | 0.00% / 0/5 | 0.00% / 0/5 |
 
+### 4.3 Episode-Level Deadline Analysis (ABI v2 Stall Campaign, `stall_10..14`)
+
+Examining per-episode deadline metrics in [../host/results_v2/campaign_summary.json](../host/results_v2/campaign_summary.json) reveals the distinction between eventual detection and timely detection across all five stall runs:
+
+| Episode (`trace_seq`) | Eventual `frac_cov` | Dropped Frames | `detected` (`n=5`) | `1–10 ms` Service Coverage | `1–10 ms` End-to-End Coverage | Behavior Under `4.5 s` Stall (`0.5–5.0 s`) |
+|---|---:|---:|---:|---:|---:|---|
+| Episode 1 (`1200..1249`) | 100.00% (`50/50`) | `0` | `5/5` (`50` alerts/run) | **0.00%** | **0.00%** | Arrived during stall (`1.20–1.25 s`), buffered in ring, examined only after monitor resumed at `~5.0 s`. |
+| Episode 2 (`3000..3049`) | 100.00% (`50/50`) | `0` | `5/5` (`50` alerts/run) | **0.00%** | **0.00%** | Arrived during stall (`3.00–3.05 s`), buffered in ring, examined only after monitor resumed at `~5.0 s`. |
+| Episode 3 (`4800..4849`) | **0.00%** (`0/50`) | `50` | `0/5` (`0` alerts/run) | **0.00%** | **0.00%** | Arrived after the 4,096-slot ring saturated (`4.80–4.85 s`); all 50 frames were dropped by the injector. |
+
+*(For comparison, in the baseline runs `base_10..14`, Episodes 1–3 achieved `100.00%` eventual coverage, `5/5` detection, `82.37%–90.03%` service coverage at `1 ms`, and `100.00%` service and end-to-end coverage at `2 ms`, `5 ms`, and `10 ms`.)*
+
 **Key findings:**
 1. **Deadline collapse exceeds drop rate:** While only `6.78%` (`407/6000`) of frames are dropped during the `4.5 s` stall, `75.95%` of scheduled frames miss the `10 ms` service and end-to-end deadlines (`24.05%` coverage) because frames queued inside the 4,096-slot ring wait up to ~4.5 s before examination.
-2. **Localized total blind spot:** Attack Episode 3 (`4800..4849`) occurs while the ring is full, yielding `0.00%` `frac_cov`, `any_cov = False`, `all_cov = False`, and `0/5` detection across every stall run in both ABI v1 and ABI v2.
-3. **ABI v1 vs ABI v2 consistency:** ABI v2 reproduces the exact physical queue-saturation dynamics (`407` median drops, `100` TP, `50` missed, `24.05%` 10 ms coverage) while eliminating startup polling races and adding bounded error/watchdog guarantees.
+2. **Delayed vs lost attack evidence:** Eventual `frac_cov` alone overstates real-time protection under stall—Episodes 1 and 2 are eventually detected (`100%` examined post-stall) with `0.00%` timely deadline coverage (`1–10 ms`), whereas Episode 3 (`4800..4849`) occurs while the ring is full and is completely lost (`0.00%` `frac_cov`, `any_cov = False`, `all_cov = False`, `0/5` detection).
+3. **ABI v1 vs ABI v2 consistency:** ABI v2 reproduces consistent software-in-the-loop ring-saturation behavior (`407` median drops in both ABI v1 `[406..413]` and ABI v2 `[406..414]`, `100` TP, `50` missed, `24.05%` 10 ms coverage) while eliminating startup polling races and adding bounded error/watchdog guarantees.
