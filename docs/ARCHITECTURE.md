@@ -2,7 +2,7 @@
 
 ## System Overview
 
-QNX Sentinel runs a deterministic software-in-the-loop (SIL) CAN security monitoring pipeline compiled with **QNX SDP 8.0.6** (`qcc`) and executed inside a **QNX 8.0.0 x86-64** virtual machine hosted on Linux/QEMU.
+QNX Sentinel runs a software-in-the-loop (SIL) CAN security monitoring pipeline, driven by a seeded synthetic trace, compiled with **QNX SDP 8.0.6** (`qcc`) and executed inside a **QNX 8.0.0 x86-64** virtual machine hosted on Linux/QEMU.
 
 ```mermaid
 flowchart LR
